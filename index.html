@@ -139,6 +139,23 @@ blockquote.q cite{display:block;margin-top:10px;font-style:normal;font-size:14px
 .scard .art .lbl{position:absolute;left:12px;bottom:10px;font-size:12px;background:var(--cream);color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:2px 10px}
 .scard .note{font-size:14px;opacity:.8;margin-top:14px}
 /* space photos */
+/* signup invitations */
+.join-cta{margin-top:56px;display:flex;align-items:center;justify-content:space-between;gap:24px 36px;flex-wrap:wrap;padding:clamp(24px,3.5vw,40px) clamp(22px,4vw,48px);border:3px solid var(--ink);border-radius:28px;background:var(--y);color:var(--ink);box-shadow:8px 8px 0 var(--ink)}
+.join-cta h3{font-family:Rye,serif;font-weight:400;font-size:clamp(1.6rem,3.2vw,2.5rem);line-height:1.05;margin-bottom:.3em}
+.join-cta p{max-width:640px;font-size:1.05rem}
+.join-cta .btn{flex:none}
+.join-band{padding:0 0 100px;background:var(--cream)}
+.join-band .join-cta{margin-top:0;background:var(--ink);color:var(--cream);box-shadow:10px 10px 0 var(--y)}
+.join-band .join-cta h3{color:var(--y)}
+.join-band .join-cta p{color:rgba(255,248,230,.88)}
+.fab{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));z-index:45;display:inline-flex;align-items:center;gap:.55em;min-height:52px;padding:.7em 1.3em;border-radius:999px;border:2.5px solid var(--ink);background:var(--y);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:5px 5px 0 var(--ink);opacity:0;visibility:hidden;transform:translateY(16px) scale(.96);transition:opacity .3s,transform .3s,visibility .3s,box-shadow .2s}
+.fab.show{opacity:1;visibility:visible;transform:none}
+.fab:hover{box-shadow:7px 7px 0 var(--ink)}
+.fab svg{width:22px;height:22px;flex:none}
+.fab:focus-visible,.join-cta .btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media (max-width:600px){.fab{width:56px;height:56px;min-height:56px;padding:0;justify-content:center}.fab span{display:none}.fab svg{width:26px;height:26px}}
+@media (max-width:860px){.join-cta{margin-top:40px;box-shadow:6px 6px 0 var(--ink)}.join-band{padding-bottom:80px}.join-band .join-cta{box-shadow:6px 6px 0 var(--y)}.fab{right:max(12px,env(safe-area-inset-right));bottom:calc(12px + env(safe-area-inset-bottom));min-height:48px;padding:.6em 1.1em;font-size:15px}}
+@media (prefers-reduced-motion:reduce){.fab{transform:none}}
 .space-photos{margin-top:64px}
 .space-photos h3{font-family:Caveat,cursive;font-weight:700;font-size:2rem;line-height:1;margin-bottom:22px}
 .space-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;padding:6px 4px 14px}
@@ -343,6 +360,11 @@ footer nav a{display:inline-flex;min-height:44px;align-items:center;padding:0 10
       <p>“We want Nirvana to be a space where people can learn about why they’re called to do what they do, to be themselves and learn what that is all about.”</p>
       <cite>Kelsie Dwight, speaking to the Daily Hampshire Gazette, Feb 2026</cite>
     </blockquote>
+
+    <div class="join-cta rv">
+      <div><h3>Make time to create.</h3><p>Come to work on your business, make something, learn a skill, or just make time for yourself. Tell us a little about you on the general intake form, and we'll help you find your spot.</p></div>
+      <a class="btn" href="#join" data-tab="t-intake">Join the Collective</a>
+    </div>
   </div>
 </section>
 
@@ -393,6 +415,15 @@ footer nav a{display:inline-flex;min-height:44px;align-items:center;padding:0 10
         <div class="rv"><figure style="--rr:1.4deg"><img src="assets/cafe-bookshelf.svg" alt="Another view of the Makers Cafe, showing the bookshelf, green double doors and tables" loading="lazy"><figcaption>Makers Cafe, from the other side</figcaption></figure></div>
         <div class="rv"><figure style="--rr:-1.2deg"><img src="assets/sullivan-entrance.svg" alt="The brick Sullivan Building entrance with tall windows and green doors, seen from the courtyard" loading="lazy"><figcaption>The Sullivan Building entrance</figcaption></figure></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="join-band" aria-labelledby="join-band-title">
+  <div class="wrap">
+    <div class="join-cta rv">
+      <div><h3 id="join-band-title">You just need a place to begin.</h3><p>You don't have to be an artist, and you don't have to have a plan. Fill out the general intake form to request to cowork, choose a pass, and tell Nirvana what you create and what you're hoping to find.</p></div>
+      <a class="btn alt" href="#join" data-tab="t-intake">Start the intake form</a>
     </div>
   </div>
 </section>
@@ -474,7 +505,7 @@ footer nav a{display:inline-flex;min-height:44px;align-items:center;padding:0 10
   <div class="wrap">
     <div class="kicker rv">Join the Nirvana Noho Collective</div>
     <h2 class="big rv">Your place to begin.</h2>
-    <p class="rv" style="max-width:700px">These are Nirvana's real forms, embedded and working. Fill one out right here, or open it in a new tab.</p>
+    <p class="rv" style="max-width:700px">We'd love to meet you. Fill out the general intake form right here to request to cowork, choose a pass, and tell us what you create and what you're hoping to find. If you'd rather use a full page, you can open the form in a new tab.</p>
     <div class="tabs" role="tablist">
       <button class="tab" role="tab" id="t-intake" aria-selected="true" aria-controls="p-intake">Coworking &amp; membership intake</button>
       <button class="tab" role="tab" id="t-gallery" aria-selected="false" aria-controls="p-gallery">Artist gallery application</button>
@@ -530,6 +561,7 @@ footer nav a{display:inline-flex;min-height:44px;align-items:center;padding:0 10
   </div>
 </footer>
 
+<a class="fab" id="fab" href="#join" data-tab="t-intake" aria-label="Join the Collective"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20 C4 14 2 9 5.5 6.5 C8 4.8 11 6.5 12 8.5 C13 6.5 16 4.8 18.5 6.5 C22 9 20 14 12 20z"/></svg><span>Join the Collective</span></a>
 <script>
 (function(){
   var RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -626,6 +658,21 @@ footer nav a{display:inline-flex;min-height:44px;align-items:center;padding:0 10
   window.addEventListener('resize',function(){size();update()});
   size(); update();
   if(!RM){ (function loop(ts){ drawDust(ts||0); requestAnimationFrame(loop); })(); } else { drawDust(0); }
+
+  /* floating signup button */
+  var fab=document.getElementById('fab'), joinSec=document.getElementById('join'), heroSec=document.getElementById('hero');
+  function fabUpdate(){
+    var pastHero=heroSec.getBoundingClientRect().bottom<=window.innerHeight*0.5;
+    var jr=joinSec.getBoundingClientRect();
+    var joinNear=jr.top<window.innerHeight && jr.bottom>0;
+    var show=pastHero && !joinNear && jr.bottom>0;
+    if(!show && fab.contains(document.activeElement)){fab.blur();}
+    fab.classList.toggle('show',show);
+    if(show){fab.removeAttribute('tabindex');fab.removeAttribute('aria-hidden');} else {fab.setAttribute('tabindex','-1');fab.setAttribute('aria-hidden','true');}
+  }
+  fabUpdate();
+  window.addEventListener('scroll',fabUpdate,{passive:true});
+  window.addEventListener('resize',fabUpdate);
   if(location.hash==='#join'){selectTab('t-intake')}
 })();
 </script>
