@@ -138,6 +138,15 @@ blockquote.q cite{display:block;margin-top:10px;font-style:normal;font-size:14px
 .scard .art img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
 .scard .art .lbl{position:absolute;left:12px;bottom:10px;font-size:12px;background:var(--cream);color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:2px 10px}
 .scard .note{font-size:14px;opacity:.8;margin-top:14px}
+/* space photos */
+.space-photos{margin-top:64px}
+.space-photos h3{font-family:Caveat,cursive;font-weight:700;font-size:2rem;line-height:1;margin-bottom:22px}
+.space-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;padding:6px 4px 14px}
+.space-strip figure{position:relative;margin:0;border:3px solid var(--ink);border-radius:22px;overflow:hidden;background:var(--cream);box-shadow:8px 8px 0 var(--ink);transform:rotate(var(--rr,0deg));transition:transform .35s ease}
+.space-strip figure:hover{transform:rotate(0deg) translateY(-4px)}
+.space-strip img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.space-strip figcaption{position:absolute;left:12px;bottom:12px;font-size:13px;font-weight:600;background:var(--cream);color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:3px 12px}
+@media (max-width:860px){.space-photos{margin-top:44px}.space-strip{grid-template-columns:1fr;gap:26px;padding:4px 8px 12px}.space-strip figure{box-shadow:6px 6px 0 var(--ink)}}
 .spin{animation:spin 18s linear infinite;transform-origin:center;transform-box:fill-box}
 @keyframes spin{to{transform:rotate(360deg)}}
 .bob{animation:bob 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
@@ -348,7 +357,7 @@ footer nav a{display:inline-flex;min-height:44px;align-items:center;padding:0 10
         <div class="txt"><span class="num">01</span><h3>Makers Cafe</h3>
           <p>A coworking café and art gallery in one. It's an open, café-style room for creative projects, meetings, workshops and presentations, with a projector for screenings and talks.</p>
           <ul><li>Creative coworking</li><li>Art gallery walls</li><li>Projector</li><li>Free coffee &amp; tea</li></ul></div>
-        <div class="art" style="--art:#FFE07a"><svg viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#141210" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M50 95h90v40a35 35 0 0 1-35 35H85a35 35 0 0 1-35-35z"/><path d="M140 105h12a16 16 0 0 1 0 32h-14"/><g class="bob"><path d="M78 80c-8-12 8-18 0-32M98 80c-8-12 8-18 0-32M118 80c-8-12 8-18 0-32"/></g><path d="M40 182h120"/></g></svg></div>
+        <div class="art"><img src="assets/cafe-bookshelf.svg" alt="Inside the Makers Cafe: tables and chairs, a blue couch, a bookshelf, and green double doors in a dark green wall" loading="lazy"><span class="lbl">Makers Cafe</span></div>
       </article>
       <article class="scard" style="--i:1;--bg:var(--leaf)">
         <div class="txt"><span class="num">02</span><h3>Community Room</h3>
@@ -376,6 +385,14 @@ footer nav a{display:inline-flex;min-height:44px;align-items:center;padding:0 10
           <p class="note">Ask about current kids' program times.</p></div>
         <div class="art" style="--art:#a9d6f2"><svg viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#141210" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><g class="bob"><rect x="40" y="70" width="44" height="44" rx="6"/><path d="M52 84h20M62 74v40"/></g><g class="bob" style="animation-delay:-1.2s"><rect x="104" y="96" width="50" height="50" rx="6"/><path d="M118 112l10 12 12-16"/></g><path d="M34 168h132"/></g></svg></div>
       </article>
+    </div>
+    <div class="space-photos">
+      <h3 class="rv">A look around</h3>
+      <div class="space-strip">
+        <div class="rv"><figure style="--rr:-1.6deg"><img src="assets/cafe-couches.svg" alt="The Makers Cafe with couches, tables and chairs, and artwork hanging on green and white walls" loading="lazy"><figcaption>Makers Cafe</figcaption></figure></div>
+        <div class="rv"><figure style="--rr:1.4deg"><img src="assets/cafe-bookshelf.svg" alt="Another view of the Makers Cafe, showing the bookshelf, green double doors and tables" loading="lazy"><figcaption>Makers Cafe, from the other side</figcaption></figure></div>
+        <div class="rv"><figure style="--rr:-1.2deg"><img src="assets/sullivan-entrance.svg" alt="The brick Sullivan Building entrance with tall windows and green doors, seen from the courtyard" loading="lazy"><figcaption>The Sullivan Building entrance</figcaption></figure></div>
+      </div>
     </div>
   </div>
 </section>
