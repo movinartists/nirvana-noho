@@ -1211,7 +1211,7 @@ a.pt-card:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
   if(RM){ userPaused=true; }
   setPlayUI();
   thumbs.forEach(function(t,i){ t.addEventListener('click',function(){go(i); start();}); });
-  slides.forEach(function(s,i){ s.addEventListener('click',function(){ var p=s.dataset.pos; if(p==='-1'||p==='-2'){go(i);start();} else if(p==='1'||p==='2'){go(i);start();} }); });
+  slides.forEach(function(s,i){ s.addEventListener('click',function(){ if(swiped){swiped=false; return;} var p=s.dataset.pos; if(p==='-1'||p==='-2'){go(i);start();} else if(p==='1'||p==='2'){go(i);start();} }); });
   stage.addEventListener('keydown',function(e){
     if(e.key==='ArrowLeft'){e.preventDefault(); go(cur-1); start();}
     else if(e.key==='ArrowRight'){e.preventDefault(); go(cur+1); start();}
@@ -1220,7 +1220,8 @@ a.pt-card:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
   });
   var sx=0, sy=0, tracking=false;
   stage.addEventListener('pointerdown',function(e){ if(e.pointerType==='mouse'&&e.button!==0) return; sx=e.clientX; sy=e.clientY; tracking=true; });
-  stage.addEventListener('pointerup',function(e){ if(!tracking) return; tracking=false; var dx=e.clientX-sx, dy=e.clientY-sy; if(Math.abs(dx)>40 && Math.abs(dx)>Math.abs(dy)*1.2){ if(dx<0) go(cur+1); else go(cur-1); start(); } });
+  var swiped=false;
+  stage.addEventListener('pointerup',function(e){ if(!tracking) return; tracking=false; var dx=e.clientX-sx, dy=e.clientY-sy; if(Math.abs(dx)>40 && Math.abs(dx)>Math.abs(dy)*1.2){ swiped=true; setTimeout(function(){swiped=false;},400); if(dx<0) go(cur+1); else go(cur-1); start(); } });
   stage.addEventListener('pointercancel',function(){tracking=false});
   wheel.addEventListener('mouseenter',function(){hovering=true; stop();});
   wheel.addEventListener('mouseleave',function(){hovering=false; start();});
