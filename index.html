@@ -421,6 +421,67 @@ footer nav a{display:inline-flex;min-height:44px;align-items:center;padding:0 10
   .manifesto .w{opacity:1}
   .wall .fr{transform:rotate(var(--rr))!important;opacity:1!important}
 }
+
+/* Our partners */
+.pt-partners{margin-top:34px}
+.pt-partners>p{max-width:760px;margin-bottom:22px}
+.pt-logos{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:4px 6px 10px 0}
+.pt-card{height:100%;display:flex;flex-direction:column;align-items:center;gap:14px;background:#fff;border:2.5px solid var(--ink);border-radius:18px;box-shadow:5px 5px 0 var(--ink);padding:22px 18px 18px;text-decoration:none;color:var(--ink);transition:transform .25s ease,box-shadow .25s ease}
+a.pt-card:hover,a.pt-card:focus-visible{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--ink)}
+a.pt-card:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.pt-logo{width:100%;height:150px;display:flex;align-items:center;justify-content:center;border-radius:12px;background:#fff;overflow:hidden}
+.pt-logo img{width:100%;height:100%;object-fit:contain}
+.pt-logo.dark{background:var(--ink);padding:10px}
+.pt-name{font-weight:700;font-size:16px;text-align:center;line-height:1.25}
+.pt-go{margin-top:auto;font-size:13px;font-weight:700;background:var(--y);border:2px solid var(--ink);border-radius:999px;padding:2px 12px}
+@media (max-width:1000px){.pt-logos{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:700px){.pt-logos{grid-template-columns:repeat(2,1fr);gap:18px}.pt-logo{height:120px}.pt-card{padding:16px 12px 14px}}
+@media (max-width:380px){.pt-logos{grid-template-columns:1fr}}
+
+/* Place photo slideshow wheel */
+.wheel{position:relative;margin-top:6px}
+.wheel-stage{position:relative;height:clamp(300px,46vw,540px);overflow:hidden;border-radius:26px;touch-action:pan-y;outline:none}
+.wheel-stage:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+.wslide{position:absolute;top:0;bottom:0;left:50%;width:min(76%,820px);margin:0;border:3px solid var(--ink);border-radius:22px;overflow:hidden;background:var(--ink);box-shadow:8px 8px 0 var(--ink);transform:translateX(-50%) scale(.7);opacity:0;transition:transform .6s cubic-bezier(.2,.8,.2,1),opacity .5s ease;cursor:pointer;z-index:1}
+.wslide img{width:100%;height:100%;object-fit:contain;background:#1d1a16}
+.wslide[data-pos="0"]{transform:translateX(-50%) scale(1) rotate(0deg);opacity:1;z-index:5;cursor:default}
+.wslide[data-pos="-1"]{transform:translateX(calc(-50% - 74%)) scale(.78) rotate(-4deg);opacity:.85;z-index:3}
+.wslide[data-pos="1"]{transform:translateX(calc(-50% + 74%)) scale(.78) rotate(4deg);opacity:.85;z-index:3}
+.wslide[data-pos="-2"]{transform:translateX(calc(-50% - 130%)) scale(.6) rotate(-8deg);opacity:.35;z-index:2}
+.wslide[data-pos="2"]{transform:translateX(calc(-50% + 130%)) scale(.6) rotate(8deg);opacity:.35;z-index:2}
+.wslide figcaption{position:absolute;left:14px;bottom:14px;max-width:calc(100% - 28px);font-size:14px;font-weight:600;background:var(--cream);color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:4px 14px;opacity:0;transition:opacity .3s}
+.wslide[data-pos="0"] figcaption{opacity:1}
+.wheel-bar{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:26px;flex-wrap:wrap}
+.wbtn{width:54px;height:54px;border-radius:50%;border:3px solid var(--ink);background:var(--y);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:4px 4px 0 var(--ink);transition:transform .2s,box-shadow .2s}
+.wbtn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.wbtn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.wbtn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wbtn svg{width:24px;height:24px}
+.wbtn.play{background:var(--ink);color:var(--y);width:48px;height:48px}
+.wbtn.play .i-play{display:none}
+.wbtn.play[aria-pressed="false"] .i-play{display:block}
+.wbtn.play[aria-pressed="false"] .i-pause{display:none}
+.wheel-count{font-weight:800;font-size:15px;min-width:64px;text-align:center;background:var(--cream);border:2.5px solid var(--ink);border-radius:999px;padding:6px 12px}
+.wheel-thumbs{display:flex;gap:10px;overflow-x:auto;padding:18px 6px 12px;scroll-snap-type:x proximity;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.wthumb{flex:0 0 auto;width:92px;height:68px;padding:0;border:2.5px solid var(--ink);border-radius:12px;overflow:hidden;background:var(--ink);cursor:pointer;opacity:.6;scroll-snap-align:center;transition:opacity .2s,transform .2s,box-shadow .2s}
+.wthumb img{width:100%;height:100%;object-fit:cover}
+.wthumb:hover{opacity:.9}
+.wthumb[aria-current="true"]{opacity:1;transform:translateY(-3px);box-shadow:0 0 0 3px var(--y),4px 4px 0 var(--ink)}
+.wthumb:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.wheel-hint{text-align:center;font-size:13.5px;color:#5b554c;margin-top:4px}
+@media (max-width:860px){
+  .wheel-stage{height:clamp(260px,72vw,420px)}
+  .wslide{width:84%;box-shadow:6px 6px 0 var(--ink)}
+  .wslide[data-pos="-1"]{transform:translateX(calc(-50% - 88%)) scale(.8) rotate(-4deg);opacity:.7}
+  .wslide[data-pos="1"]{transform:translateX(calc(-50% + 88%)) scale(.8) rotate(4deg);opacity:.7}
+  .wslide figcaption{font-size:12.5px;left:10px;bottom:10px;padding:3px 11px}
+  .wthumb{width:74px;height:56px}
+  .wheel-bar{margin-top:20px;gap:12px}
+}
+@media (prefers-reduced-motion:reduce){.wslide,.wslide figcaption{transition:none}}
+.wslide[data-pos="far-l"]{transform:translateX(calc(-50% - 170%)) scale(.5) rotate(-10deg);opacity:0;z-index:1;pointer-events:none}
+.wslide[data-pos="far-r"]{transform:translateX(calc(-50% + 170%)) scale(.5) rotate(10deg);opacity:0;z-index:1;pointer-events:none}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 </style>
 </head>
 <body>
@@ -565,10 +626,51 @@ footer nav a{display:inline-flex;min-height:44px;align-items:center;padding:0 10
     </div>
     <div class="space-photos">
       <h3 class="rv">A look around</h3>
-      <div class="space-strip">
-        <div class="rv"><figure style="--rr:-1.6deg"><img src="assets/cafe-couches.svg" alt="The Makers Cafe with couches, tables and chairs, and artwork hanging on green and white walls" loading="lazy"><figcaption>Makers Cafe</figcaption></figure></div>
-        <div class="rv"><figure style="--rr:1.4deg"><img src="assets/cafe-bookshelf.svg" alt="Another view of the Makers Cafe, showing the bookshelf, green double doors and tables" loading="lazy"><figcaption>Makers Cafe, from the other side</figcaption></figure></div>
-        <div class="rv"><figure style="--rr:-1.2deg"><img src="assets/sullivan-entrance.svg" alt="The brick Sullivan Building entrance with tall windows and green doors, seen from the courtyard" loading="lazy"><figcaption>The Sullivan Building entrance</figcaption></figure></div>
+      <div class="wheel rv" id="wheel" role="region" aria-roledescription="carousel" aria-label="Photos of Nirvana Noho">
+      <div class="wheel-stage" id="wheelStage" tabindex="0" aria-label="Photo slideshow. Use the left and right arrow keys to change photos.">
+        <figure class="wslide" data-i="0" role="group" aria-roledescription="slide" aria-label="1 of 16"><img src="assets/cafe-couches.svg" alt="The Makers Cafe with couches, tables and chairs, and artwork hanging on green and white walls" draggable="false"><figcaption>Makers Cafe</figcaption></figure>
+        <figure class="wslide" data-i="1" role="group" aria-roledescription="slide" aria-label="2 of 16"><img src="assets/cafe-bookshelf.svg" alt="Another view of the Makers Cafe, showing the bookshelf, green double doors and tables" draggable="false"><figcaption>Makers Cafe, from the other side</figcaption></figure>
+        <figure class="wslide" data-i="2" role="group" aria-roledescription="slide" aria-label="3 of 16"><img src="assets/sullivan-entrance.svg" alt="The brick Sullivan Building entrance with tall windows and green doors, seen from the courtyard" loading="lazy" draggable="false"><figcaption>The Sullivan Building entrance</figcaption></figure>
+        <figure class="wslide" data-i="3" role="group" aria-roledescription="slide" aria-label="4 of 16"><img src="assets/studio-door.svg" alt="A doorway opening into a bright room with white brick walls and dark flooring" loading="lazy" draggable="false"><figcaption>A doorway into a bright room</figcaption></figure>
+        <figure class="wslide" data-i="4" role="group" aria-roledescription="slide" aria-label="5 of 16"><img src="assets/studio-selfie.svg" alt="Three people smiling in Nirvana's white-brick studio" loading="lazy" draggable="false"><figcaption>Smiles in the studio</figcaption></figure>
+        <figure class="wslide" data-i="5" role="group" aria-roledescription="slide" aria-label="6 of 16"><img src="assets/place-door-sign.svg" alt="A door stenciled with the Nirvana logo, beside a glass panel lettered “Creative Wellness Hub”" loading="lazy" draggable="false"><figcaption>The Nirvana door</figcaption></figure>
+        <figure class="wslide" data-i="6" role="group" aria-roledescription="slide" aria-label="7 of 16"><img src="assets/place-art-room.svg" alt="A room with green double doors, a cream armchair, tables and chairs, and artwork on green and white walls" loading="lazy" draggable="false"><figcaption>Tables, chairs and art on the walls</figcaption></figure>
+        <figure class="wslide" data-i="7" role="group" aria-roledescription="slide" aria-label="8 of 16"><img src="assets/place-supplies-shelf.svg" alt="A wooden shelf holding books, board games, colored pencils, pens and office supplies" loading="lazy" draggable="false"><figcaption>Books, games and shared supplies</figcaption></figure>
+        <figure class="wslide" data-i="8" role="group" aria-roledescription="slide" aria-label="9 of 16"><img src="assets/place-sewing-machine.svg" alt="A white sewing machine on a wooden table beside a jar of scissors labeled Safety Pins, Buttons and Misc" loading="lazy" draggable="false"><figcaption>A sewing machine and supplies</figcaption></figure>
+        <figure class="wslide" data-i="9" role="group" aria-roledescription="slide" aria-label="10 of 16"><img src="assets/place-work-together-sign.svg" alt="A tabletop sign reading “Let’s work together, NirvanaNOHO.com,” with a crystal in front" loading="lazy" draggable="false"><figcaption>“Let’s work together”</figcaption></figure>
+        <figure class="wslide" data-i="10" role="group" aria-roledescription="slide" aria-label="11 of 16"><img src="assets/place-craft-table.svg" alt="An overhead view of a round table covered with collage papers, scissors and a tablet, with a person drawing" loading="lazy" draggable="false"><figcaption>Collage and crafts at the table</figcaption></figure>
+        <figure class="wslide" data-i="11" role="group" aria-roledescription="slide" aria-label="12 of 16"><img src="assets/place-stone-wall-room.svg" alt="An empty room with white-painted stone and brick walls, two small windows, a drop ceiling and dark flooring" loading="lazy" draggable="false"><figcaption>A room with stone walls</figcaption></figure>
+        <figure class="wslide" data-i="12" role="group" aria-roledescription="slide" aria-label="13 of 16"><img src="assets/place-green-screen-setup.svg" alt="A photo setup with a green screen, a small white lace tent decorated with red hearts, and studio lights and umbrellas against stone walls" loading="lazy" draggable="false"><figcaption>Green screen and photo lights</figcaption></figure>
+        <figure class="wslide" data-i="13" role="group" aria-roledescription="slide" aria-label="14 of 16"><img src="assets/place-projector-screen.svg" alt="A video game projected onto a painted brick wall beneath a ceiling-mounted projector, next to a wooden door" loading="lazy" draggable="false"><figcaption>A game on the projector screen</figcaption></figure>
+        <figure class="wslide" data-i="14" role="group" aria-roledescription="slide" aria-label="15 of 16"><img src="assets/place-gallery-wall.svg" alt="Framed photographs of sea life, including a seahorse, hanging on a gallery wall" loading="lazy" draggable="false"><figcaption>Framed art on the gallery wall</figcaption></figure>
+        <figure class="wslide" data-i="15" role="group" aria-roledescription="slide" aria-label="16 of 16"><img src="assets/place-office-desk.svg" alt="A room with a wooden desk and laptop, a filing cabinet, a baby swing and a playpen, and a high window in white walls" loading="lazy" draggable="false"><figcaption>A desk and play corner</figcaption></figure>
+      </div>
+      <div class="wheel-bar">
+        <button type="button" class="wbtn" id="wheelPrev" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" class="wbtn play" id="wheelPlay" aria-pressed="true" aria-label="Pause slideshow"><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M8 5l11 7-11 7z"/></svg></button>
+        <span class="wheel-count" id="wheelCount" aria-hidden="true">1 / 16</span>
+        <button type="button" class="wbtn" id="wheelNext" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+      <div class="wheel-thumbs" id="wheelThumbs" aria-label="Choose a photo">
+        <button type="button" class="wthumb" data-go="0" aria-label="Show photo 1: Makers Cafe" aria-current="true"><img src="assets/cafe-couches.svg" alt="" loading="lazy" draggable="false"></button>
+        <button type="button" class="wthumb" data-go="1" aria-label="Show photo 2: Makers Cafe, from the other side"><img src="assets/cafe-bookshelf.svg" alt="" loading="lazy" draggable="false"></button>
+        <button type="button" class="wthumb" data-go="2" aria-label="Show photo 3: The Sullivan Building entrance"><img src="assets/sullivan-entrance.svg" alt="" loading="lazy" draggable="false"></button>
+        <button type="button" class="wthumb" data-go="3" aria-label="Show photo 4: A doorway into a bright room"><img src="assets/studio-door.svg" alt="" loading="lazy" draggable="false"></button>
+        <button type="button" class="wthumb" data-go="4" aria-label="Show photo 5: Smiles in the studio"><img src="assets/studio-selfie.svg" alt="" loading="lazy" draggable="false"></button>
+        <button type="button" class="wthumb" data-go="5" aria-label="Show photo 6: The Nirvana door"><img src="assets/place-door-sign.svg" alt="" loading="lazy" draggable="false"></button>
+        <button type="button" class="wthumb" data-go="6" aria-label="Show photo 7: Tables, chairs and art on the walls"><img src="assets/place-art-room.svg" alt="" loading="lazy" draggable="false"></button>
+        <button type="button" class="wthumb" data-go="7" aria-label="Show photo 8: Books, games and shared supplies"><img src="assets/place-supplies-shelf.svg" alt="" loading="lazy" draggable="false"></button>
+        <button type="button" class="wthumb" data-go="8" aria-label="Show photo 9: A sewing machine and supplies"><img src="assets/place-sewing-machine.svg" alt="" loading="lazy" draggable="false"></button>
+        <button type="button" class="wthumb" data-go="9" aria-label="Show photo 10: “Let’s work together”"><img src="assets/place-work-together-sign.svg" alt="" loading="lazy" draggable="false"></button>
+        <button type="button" class="wthumb" data-go="10" aria-label="Show photo 11: Collage and crafts at the table"><img src="assets/place-craft-table.svg" alt="" loading="lazy" draggable="false"></button>
+        <button type="button" class="wthumb" data-go="11" aria-label="Show photo 12: A room with stone walls"><img src="assets/place-stone-wall-room.svg" alt="" loading="lazy" draggable="false"></button>
+        <button type="button" class="wthumb" data-go="12" aria-label="Show photo 13: Green screen and photo lights"><img src="assets/place-green-screen-setup.svg" alt="" loading="lazy" draggable="false"></button>
+        <button type="button" class="wthumb" data-go="13" aria-label="Show photo 14: A game on the projector screen"><img src="assets/place-projector-screen.svg" alt="" loading="lazy" draggable="false"></button>
+        <button type="button" class="wthumb" data-go="14" aria-label="Show photo 15: Framed art on the gallery wall"><img src="assets/place-gallery-wall.svg" alt="" loading="lazy" draggable="false"></button>
+        <button type="button" class="wthumb" data-go="15" aria-label="Show photo 16: A desk and play corner"><img src="assets/place-office-desk.svg" alt="" loading="lazy" draggable="false"></button>
+      </div>
+      <p class="wheel-hint">Swipe, use the arrows, or tap a thumbnail to look around.</p>
+      <p class="sr-only" id="wheelLive" aria-live="polite"></p>
       </div>
     </div>
 
@@ -695,6 +797,21 @@ footer nav a{display:inline-flex;min-height:44px;align-items:center;padding:0 10
     <div class="kicker rv">Partners &amp; sponsors</div>
     <h2 class="big rv" id="pt-title">Your partnership builds community.</h2>
     <p class="pt-intro rv">Every partnership directly supports affordable creative wellness programming, local artists, entrepreneurs, educators, families, and community initiatives throughout the Pioneer Valley. When our community grows, our partners grow alongside it.</p>
+
+    <div class="pt-partners" id="our-partners">
+      <h3 class="pt-label rv">Our partners</h3>
+      <p class="rv">Meet the community partners who already work alongside Nirvana.</p>
+      <ul class="pt-logos">
+        <li class="rv"><div class="pt-card"><span class="pt-logo"><img src="assets/partner-soulcare-love.svg" alt="SoulCare Love, LLC logo: “In sound we are one”" loading="lazy"></span><span class="pt-name">SoulCare Love, LLC</span></div></li>
+        <li class="rv"><div class="pt-card"><span class="pt-logo"><img src="assets/partner-discovering-shadow.svg" alt="Discovering Shadow logo: wellness mindset coaching" loading="lazy"></span><span class="pt-name">Discovering Shadow</span></div></li>
+        <li class="rv"><a class="pt-card" href="https://www.sunflowerspa.love/" target="_blank" rel="noopener" aria-label="Sunflower Spa (opens in a new tab)"><span class="pt-logo"><img src="assets/partner-sunflower.svg" alt="Sunflower logo" loading="lazy"></span><span class="pt-name">Sunflower Spa</span><span class="pt-go" aria-hidden="true">Visit site ↗</span></a></li>
+        <li class="rv"><a class="pt-card" href="https://www.massnow.org/" target="_blank" rel="noopener" aria-label="MassNOW (opens in a new tab)"><span class="pt-logo dark"><img src="assets/partner-massnow.svg" alt="MassNOW logo" loading="lazy"></span><span class="pt-name">MassNOW</span><span class="pt-go" aria-hidden="true">Visit site ↗</span></a></li>
+        <li class="rv"><a class="pt-card" href="tel:+1413-584-9032" aria-label="Call Academy of Music at 413-584-9032"><span class="pt-logo"><img src="assets/partner-academy-of-music.svg" alt="Academy of Music logo" loading="lazy"></span><span class="pt-name">Academy of Music</span><span class="pt-go" aria-hidden="true">Call 413-584-9032</span></a></li>
+        <li class="rv"><a class="pt-card" href="mailto:ezraprior1@gmail.com" aria-label="Email Change of Pace Massage Therapy with Ezra Prior"><span class="pt-logo"><img src="assets/partner-change-of-pace.svg" alt="Change of Pace Massage Therapy with Ezra Prior" loading="lazy"></span><span class="pt-name">Change of Pace Massage Therapy</span><span class="pt-go" aria-hidden="true">Email ✉</span></a></li>
+        <li class="rv"><a class="pt-card" href="https://thelavacenter.org/" target="_blank" rel="noopener" aria-label="LAVA Center (opens in a new tab)"><span class="pt-logo"><img src="assets/partner-lava-center.svg" alt="Logo for LAVA Center, a local arts hub." loading="lazy"></span><span class="pt-name">LAVA Center</span><span class="pt-go" aria-hidden="true">Visit site ↗</span></a></li>
+      </ul>
+    </div>
+
 
     <h3 class="pt-label rv">Ways to partner</h3>
     <div class="pt-ways">
@@ -1057,6 +1174,64 @@ footer nav a{display:inline-flex;min-height:44px;align-items:center;padding:0 10
     });
   })();
   if(location.hash==='#join'){selectTab('t-intake')}
+})();
+</script>
+
+<script>
+/* Place photo slideshow wheel */
+(function(){
+  var wheel=document.getElementById('wheel'); if(!wheel) return;
+  var stage=document.getElementById('wheelStage');
+  var slides=[].slice.call(stage.querySelectorAll('.wslide'));
+  var thumbs=[].slice.call(wheel.querySelectorAll('.wthumb'));
+  var prev=document.getElementById('wheelPrev'), next=document.getElementById('wheelNext'), play=document.getElementById('wheelPlay');
+  var count=document.getElementById('wheelCount'), live=document.getElementById('wheelLive'), strip=document.getElementById('wheelThumbs');
+  var n=slides.length, cur=0, timer=null, hovering=false, focused=false, userPaused=false;
+  var RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var DELAY=5000;
+  function render(announce){
+    slides.forEach(function(s,i){
+      var d=i-cur; if(d>n/2) d-=n; if(d<-n/2) d+=n;
+      s.dataset.pos = Math.abs(d)>2 ? (d>0?'far-r':'far-l') : String(d);
+      var on=d===0; s.setAttribute('aria-hidden', on?'false':'true');
+    });
+    thumbs.forEach(function(t,i){ if(i===cur) t.setAttribute('aria-current','true'); else t.removeAttribute('aria-current'); });
+    count.textContent=(cur+1)+' / '+n;
+    if(announce){ var cap=slides[cur].querySelector('figcaption'); live.textContent='Photo '+(cur+1)+' of '+n+': '+(cap?cap.textContent:''); }
+    var t=thumbs[cur];
+    if(t && strip.scrollWidth>strip.clientWidth){ var left=t.offsetLeft-strip.offsetLeft-(strip.clientWidth-t.offsetWidth)/2; strip.scrollTo({left:left,behavior:RM?'auto':'smooth'}); }
+  }
+  function go(i,announce){ cur=(i%n+n)%n; render(announce!==false); }
+  function stop(){ if(timer){clearInterval(timer); timer=null;} }
+  function start(){ stop(); if(RM||userPaused||hovering||focused||document.hidden) return; timer=setInterval(function(){go(cur+1,false)},DELAY); }
+  function setPlayUI(){ var playing=!userPaused && !RM; play.setAttribute('aria-pressed', playing?'true':'false'); play.setAttribute('aria-label', playing?'Pause slideshow':'Play slideshow'); }
+  prev.addEventListener('click',function(){go(cur-1); start();});
+  next.addEventListener('click',function(){go(cur+1); start();});
+  play.addEventListener('click',function(){ userPaused = !(userPaused||RM); if(RM){RM=false;} setPlayUI(); start(); });
+  if(RM){ userPaused=true; }
+  setPlayUI();
+  thumbs.forEach(function(t,i){ t.addEventListener('click',function(){go(i); start();}); });
+  slides.forEach(function(s,i){ s.addEventListener('click',function(){ var p=s.dataset.pos; if(p==='-1'||p==='-2'){go(i);start();} else if(p==='1'||p==='2'){go(i);start();} }); });
+  stage.addEventListener('keydown',function(e){
+    if(e.key==='ArrowLeft'){e.preventDefault(); go(cur-1); start();}
+    else if(e.key==='ArrowRight'){e.preventDefault(); go(cur+1); start();}
+    else if(e.key==='Home'){e.preventDefault(); go(0); start();}
+    else if(e.key==='End'){e.preventDefault(); go(n-1); start();}
+  });
+  var sx=0, sy=0, tracking=false;
+  stage.addEventListener('pointerdown',function(e){ if(e.pointerType==='mouse'&&e.button!==0) return; sx=e.clientX; sy=e.clientY; tracking=true; });
+  stage.addEventListener('pointerup',function(e){ if(!tracking) return; tracking=false; var dx=e.clientX-sx, dy=e.clientY-sy; if(Math.abs(dx)>40 && Math.abs(dx)>Math.abs(dy)*1.2){ if(dx<0) go(cur+1); else go(cur-1); start(); } });
+  stage.addEventListener('pointercancel',function(){tracking=false});
+  wheel.addEventListener('mouseenter',function(){hovering=true; stop();});
+  wheel.addEventListener('mouseleave',function(){hovering=false; start();});
+  wheel.addEventListener('focusin',function(){focused=true; stop();});
+  wheel.addEventListener('focusout',function(e){ if(!wheel.contains(e.relatedTarget)){focused=false; start();} });
+  document.addEventListener('visibilitychange',function(){ if(document.hidden) stop(); else start(); });
+  render(false);
+  if('IntersectionObserver' in window){
+    var seen=false;
+    new IntersectionObserver(function(en){ en.forEach(function(x){ if(x.isIntersecting){seen=true; start();} else if(seen){stop();} }); },{threshold:.25}).observe(wheel);
+  } else start();
 })();
 </script>
 </body>
