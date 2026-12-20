@@ -1,280 +1,4 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Nirvana Noho · Creative Wellness Hub · Northampton, MA</title>
-<meta name="description" content="Nirvana Noho is a membership-based creative wellness hub in downtown Northampton, MA: creative coworking, a Makers Cafe gallery, a community and movement room, and a recording studio.">
-<meta name="theme-color" content="#FFC814">
-<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rye&family=Outfit:wght@300;400;500;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
-<style>
-:root{
-  --y:#FFC814; --y2:#FFD84D; --y3:#F2A900; --ink:#141210; --ink2:#24201b;
-  --cream:#FFF8E6; --green:#1F8A3B; --leaf:#8CC63F; --red:#E2401C; --blue:#3A8FCB; --plum:#5a2a6e;
-  --r:22px; --maxw:1200px;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:Outfit,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55;overflow-x:hidden;font-size:17px}
-@supports (overflow:clip){body{overflow-x:clip}}
-img{max-width:100%;display:block}
-a{color:inherit}
-.rye{font-family:Rye,Georgia,serif;font-weight:400;letter-spacing:.01em}
-.hand{font-family:Caveat,cursive}
-.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:.75em 1.4em;border-radius:999px;font-weight:700;text-decoration:none;border:2.5px solid var(--ink);background:var(--ink);color:var(--y);transition:transform .2s,box-shadow .2s,background .2s;box-shadow:4px 4px 0 var(--ink);font-size:16px;cursor:pointer}
-.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
-.btn.alt{background:var(--y);color:var(--ink)}
-.btn.ghost{background:transparent;color:inherit;box-shadow:none;border-color:currentColor}
-.btn.ghost:hover{box-shadow:none;background:rgba(255,255,255,.08)}
-.kicker{font-family:Caveat,cursive;font-size:1.6rem;font-weight:700;color:var(--green);line-height:1}
-h2.big{font-family:Rye,serif;font-weight:400;font-size:clamp(2.2rem,5.6vw,4.6rem);line-height:1.02;margin:.15em 0 .35em}
-
-/* NAV */
-.nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:10px max(16px,env(safe-area-inset-left));transition:background .3s,box-shadow .3s}
-.nav.solid{background:rgba(255,248,230,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 2px 0 var(--ink)}
-.nav .brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px}
-.nav .brand img{height:44px;width:auto}
-.nav ul{display:flex;gap:4px;list-style:none;align-items:center}
-.nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:600;border-radius:999px;font-size:15px}
-.nav ul a:hover{background:rgba(20,18,16,.08)}
-.nav ul .btn{min-height:44px;padding:0 18px;color:var(--y);box-shadow:3px 3px 0 var(--ink)}
-.burger{display:none;width:48px;height:48px;border:2.5px solid var(--ink);border-radius:14px;background:var(--y);cursor:pointer;position:relative}
-.burger span{position:absolute;left:11px;right:11px;height:3px;background:var(--ink);border-radius:2px;transition:transform .3s,opacity .3s}
-.burger span:nth-child(1){top:14px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:28px}
-.burger[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
-.burger[aria-expanded=true] span:nth-child(2){opacity:0}
-.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-@media (max-width:960px){
-  .burger{display:block}
-  .nav ul{position:fixed;inset:68px 12px auto 12px;flex-direction:column;align-items:stretch;background:var(--y);border:2.5px solid var(--ink);border-radius:20px;padding:12px;box-shadow:6px 6px 0 var(--ink);transform:translateY(-12px) scale(.98);opacity:0;pointer-events:none;transition:.25s}
-  .nav ul.open{opacity:1;transform:none;pointer-events:auto}
-  .nav ul a{font-size:18px;min-height:48px;padding:0 14px}
-  .nav ul .btn{margin-top:6px}
-}
-
-/* HERO */
-#hero{position:relative;height:440vh;height:440svh;background:var(--y)}
-.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(120% 90% at 50% 45%,#FFE48A 0%,var(--y2) 22%,var(--y) 48%,var(--y3) 100%)}
-#dust{position:absolute;inset:0;width:100%;height:100%}
-.spiral{position:absolute;left:50%;top:50%;width:170vmax;height:170vmax;transform:translate(-50%,-50%);pointer-events:none}
-.spiral path{fill:none;stroke:var(--ink);stroke-linecap:round;stroke-width:1.15;opacity:.88}
-.glowring{position:absolute;left:50%;top:50%;width:min(78vmin,620px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;box-shadow:0 0 0 2px rgba(255,255,255,.55),0 0 60px 20px rgba(255,255,255,.35) inset,0 0 80px rgba(255,255,255,.4);pointer-events:none}
-.herologo{position:absolute;left:50%;top:47%;width:min(62vmin,520px);transform:translate(-50%,-50%);will-change:transform,opacity}
-.herologo svg{width:100%;height:auto;overflow:visible}
-.herologo #lmark{transform-box:fill-box;transform-origin:20% 30%}
-.tag{position:absolute;left:0;right:0;bottom:12%;text-align:center;padding:0 20px;will-change:opacity,transform}
-.tag p{font-size:clamp(1.05rem,2.2vw,1.35rem);font-weight:600}
-.tag .hand{font-size:clamp(1.8rem,4vw,2.6rem);display:block;color:var(--ink);line-height:1}
-.scrollcue{display:inline-flex;margin-top:14px;flex-direction:column;align-items:center;font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
-.scrollcue i{width:24px;height:38px;border:2.5px solid var(--ink);border-radius:14px;margin-top:6px;position:relative}
-.scrollcue i::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;background:var(--ink);border-radius:2px;animation:cue 1.6s infinite}
-@keyframes cue{0%{transform:translateY(0);opacity:1}100%{transform:translateY(12px);opacity:0}}
-.words{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
-.words span{grid-area:1/1;font-family:Rye,serif;font-size:clamp(3.4rem,13vw,11rem);line-height:1;color:var(--ink);opacity:0;will-change:transform,opacity;text-shadow:0 0 18px #FFD84D,0 0 8px #FFD84D,0 0 3px #FFD84D,4px 4px 0 rgba(255,255,255,.5)}
-.portal{position:absolute;inset:0;clip-path:polygon(50% 50%,50% 50%,50% 50%,50% 50%);-webkit-clip-path:polygon(50% 50%,50% 50%,50% 50%,50% 50%);background:var(--ink);will-change:clip-path}
-.portal img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:35% 40%;will-change:transform}
-.portal::before{content:"";position:absolute;inset:-40px;background:url("assets/studio-selfie.svg") 35% 40%/cover no-repeat;filter:blur(28px) brightness(.5);transform:scale(1.1)}
-@media (min-width:861px){.portal img{object-position:35% 90%}}
-@media (max-width:860px){.portal img{object-fit:contain;object-position:50% 0%}}
-.portal .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,18,16,.15),rgba(20,18,16,.75))}
-.portal .ptxt{position:absolute;left:0;right:0;bottom:12%;padding:0 24px;text-align:center;color:var(--cream)}
-.portal .ptxt h1{font-family:Rye,serif;font-weight:400;font-size:clamp(2.4rem,7vw,5.8rem);line-height:1.02;text-shadow:0 4px 30px rgba(0,0,0,.5)}
-.portal .ptxt h1 em{font-style:normal;color:var(--y)}
-.portal .ptxt p{max-width:640px;margin:14px auto 22px;font-size:clamp(1rem,1.8vw,1.2rem);opacity:.92}
-.portal .ptxt .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-@media (max-width:860px) and (max-height:740px){.portal .ptxt{bottom:4%}.portal .ptxt h1{font-size:2rem}.portal .ptxt p{margin:8px auto 12px}.portal .ptxt .btns{gap:8px}}
-@media (max-width:860px) and (max-height:600px){.portal .ptxt{bottom:2%}.portal .ptxt h1{font-size:1.7rem}.portal .ptxt p{font-size:.95rem;margin:6px auto 10px}}
-.pframe{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
-.pframe path{fill:none;stroke:var(--ink);stroke-linejoin:round;stroke-linecap:round}
-.pheart{position:absolute;left:50%;top:50%;width:44px;transform:translate(-50%,-50%);opacity:0}
-.pheart2{position:absolute;left:50%;top:50%;width:120px;height:120px;margin:-60px 0 0 -60px;will-change:transform,opacity}
-.credit{position:absolute;right:10px;bottom:8px;font-size:11px;color:rgba(255,248,230,.75)}
-
-/* MARQUEE */
-.marquee{background:var(--ink);color:var(--y);overflow:hidden;border-block:3px solid var(--ink);position:relative;z-index:2}
-.marquee .track{display:flex;width:max-content;animation:mq 28s linear infinite}
-.marquee span{font-family:Rye,serif;font-size:clamp(1.4rem,3vw,2.2rem);padding:14px 22px;white-space:nowrap;display:flex;align-items:center;gap:22px}
-.marquee span::after{content:"✺";color:var(--leaf);font-family:Outfit}
-@keyframes mq{to{transform:translateX(-50%)}}
-
-/* ABOUT */
-#about{background:var(--ink);color:var(--cream);padding:110px 0 120px;position:relative;overflow:hidden}
-#about .kicker{color:var(--y)}
-.manifesto{font-size:clamp(1.6rem,3.6vw,2.9rem);font-weight:300;line-height:1.25;max-width:980px}
-.manifesto b{font-weight:800;color:var(--y)}
-.manifesto .w{opacity:.18;transition:opacity .25s}
-.manifesto .w.on{opacity:1}
-.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;margin-top:70px;align-items:center}
-.photo-card{position:relative;border:3px solid var(--y);border-radius:var(--r);overflow:hidden;transform:rotate(-2deg);box-shadow:10px 10px 0 var(--y)}
-.photo-card img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:35% 40%}
-.photo-card figcaption{position:absolute;left:0;right:0;bottom:0;padding:10px 14px;font-size:12px;background:linear-gradient(0deg,rgba(0,0,0,.7),transparent);color:#fff}
-.story p{margin-bottom:1em;color:rgba(255,248,230,.88)}
-.story h3{font-family:Rye,serif;font-weight:400;font-size:1.9rem;color:var(--y);margin-bottom:.4em}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:70px}
-.fact{border:2px solid rgba(255,200,20,.5);border-radius:18px;padding:20px}
-.fact b{display:block;font-family:Rye,serif;font-weight:400;font-size:clamp(1.6rem,3vw,2.3rem);color:var(--y);line-height:1.1}
-.fact span{font-size:15px;color:rgba(255,248,230,.8)}
-blockquote.q{margin-top:70px;border-left:6px solid var(--y);padding:6px 0 6px 24px;max-width:900px}
-blockquote.q p{font-family:Caveat,cursive;font-size:clamp(1.8rem,3.6vw,2.7rem);line-height:1.15;color:var(--cream)}
-blockquote.q cite{display:block;margin-top:10px;font-style:normal;font-size:14px;color:rgba(255,248,230,.65)}
-
-/* SPACES */
-#spaces{padding:110px 0 60px;background:var(--cream)}
-.spaces-head{display:flex;justify-content:space-between;gap:30px;align-items:end;flex-wrap:wrap;margin-bottom:40px}
-.spaces-head p{max-width:440px}
-.stack{position:relative}
-.scard{position:sticky;top:calc(84px + var(--i)*14px);min-height:min(66vh,560px);margin-bottom:34px;border:3px solid var(--ink);border-radius:28px;background:var(--bg);color:var(--fg,var(--ink));display:grid;grid-template-columns:1.1fr .9fr;overflow:hidden;box-shadow:0 -4px 0 rgba(0,0,0,.04);transform-origin:50% 0}
-.scard .txt{padding:clamp(26px,4vw,56px);display:flex;flex-direction:column;justify-content:center}
-.scard .num{font-family:Caveat,cursive;font-size:1.6rem;font-weight:700;opacity:.8}
-.scard h3{font-family:Rye,serif;font-weight:400;font-size:clamp(2rem,4.4vw,3.6rem);line-height:1.02;margin:.1em 0 .35em}
-.scard ul{list-style:none;margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
-.scard li{border:2px solid currentColor;border-radius:999px;padding:5px 13px;font-size:14px;font-weight:600}
-.scard .art{position:relative;border-left:3px solid var(--ink);background:var(--art,rgba(0,0,0,.06));display:grid;place-items:center;overflow:hidden}
-.scard .art svg{width:72%;max-width:340px;height:auto}
-.scard .art img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
-.scard .art .lbl{position:absolute;left:12px;bottom:10px;font-size:12px;background:var(--cream);color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:2px 10px}
-.scard .note{font-size:14px;opacity:.8;margin-top:14px}
-/* space photos */
-/* signup invitations */
-.join-cta{margin-top:56px;display:flex;align-items:center;justify-content:space-between;gap:24px 36px;flex-wrap:wrap;padding:clamp(24px,3.5vw,40px) clamp(22px,4vw,48px);border:3px solid var(--ink);border-radius:28px;background:var(--y);color:var(--ink);box-shadow:8px 8px 0 var(--ink)}
-.join-cta h3{font-family:Rye,serif;font-weight:400;font-size:clamp(1.6rem,3.2vw,2.5rem);line-height:1.05;margin-bottom:.3em}
-.join-cta p{max-width:640px;font-size:1.05rem}
-.join-cta .btn{flex:none}
-.join-band{padding:0 0 100px;background:var(--cream)}
-.join-band .join-cta{margin-top:0;background:var(--ink);color:var(--cream);box-shadow:10px 10px 0 var(--y)}
-.join-band .join-cta h3{color:var(--y)}
-.join-band .join-cta p{color:rgba(255,248,230,.88)}
-.fab{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));z-index:45;display:inline-flex;align-items:center;gap:.55em;min-height:52px;padding:.7em 1.3em;border-radius:999px;border:2.5px solid var(--ink);background:var(--y);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:5px 5px 0 var(--ink);opacity:0;visibility:hidden;transform:translateY(16px) scale(.96);transition:opacity .3s,transform .3s,visibility .3s,box-shadow .2s}
-.fab.show{opacity:1;visibility:visible;transform:none}
-.fab:hover{box-shadow:7px 7px 0 var(--ink)}
-.fab svg{width:22px;height:22px;flex:none}
-.fab:focus-visible,.join-cta .btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-@media (max-width:600px){.fab{width:56px;height:56px;min-height:56px;padding:0;justify-content:center}.fab span{display:none}.fab svg{width:26px;height:26px}}
-@media (max-width:860px){.join-cta{margin-top:40px;box-shadow:6px 6px 0 var(--ink)}.join-band{padding-bottom:80px}.join-band .join-cta{box-shadow:6px 6px 0 var(--y)}.fab{right:max(12px,env(safe-area-inset-right));bottom:calc(12px + env(safe-area-inset-bottom));min-height:48px;padding:.6em 1.1em;font-size:15px}}
-@media (prefers-reduced-motion:reduce){.fab{transform:none}}
-.space-photos{margin-top:64px}
-.space-photos h3{font-family:Caveat,cursive;font-weight:700;font-size:2rem;line-height:1;margin-bottom:22px}
-.space-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;padding:6px 4px 14px}
-.space-strip figure{position:relative;margin:0;border:3px solid var(--ink);border-radius:22px;overflow:hidden;background:var(--cream);box-shadow:8px 8px 0 var(--ink);transform:rotate(var(--rr,0deg));transition:transform .35s ease}
-.space-strip figure:hover{transform:rotate(0deg) translateY(-4px)}
-.space-strip img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
-.space-strip figcaption{position:absolute;left:12px;bottom:12px;font-size:13px;font-weight:600;background:var(--cream);color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:3px 12px}
-@media (max-width:860px){.space-photos{margin-top:44px}.space-strip{grid-template-columns:1fr;gap:26px;padding:4px 8px 12px}.space-strip figure{box-shadow:6px 6px 0 var(--ink)}}
-.spin{animation:spin 18s linear infinite;transform-origin:center;transform-box:fill-box}
-@keyframes spin{to{transform:rotate(360deg)}}
-.bob{animation:bob 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
-@keyframes bob{50%{transform:translateY(-10px) rotate(-3deg)}}
-.eq rect{animation:eq 1s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:bottom}
-@keyframes eq{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
-
-
-/* FRONT DESK */
-#frontdesk{padding:110px 0 120px;background:var(--y);background-image:radial-gradient(rgba(20,18,16,.09) 1.6px,transparent 1.8px);background-size:26px 26px;position:relative;overflow:hidden;border-top:3px solid var(--ink)}
-#frontdesk .kicker{color:var(--ink)}
-.fd-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
-.fd-head p{max-width:640px;font-size:1.08rem}
-.fd-bell{flex:none;width:150px;height:auto;margin-bottom:-6px}
-.fd-bell .rk{transform-origin:50% 20%;transform-box:fill-box}
-.fd-bell:hover .rk{animation:fdring .6s ease-in-out 1}
-@keyframes fdring{20%{transform:rotate(-8deg)}40%{transform:rotate(7deg)}60%{transform:rotate(-4deg)}80%{transform:rotate(2deg)}}
-.fd-desk{margin-top:44px}
-.fd-items{display:grid;grid-template-columns:1fr 1fr;gap:28px;position:relative;z-index:2;padding:0 14px}
-.fd-btn{position:relative;display:grid;grid-template-columns:auto 1fr;gap:6px 18px;align-items:center;text-align:left;width:100%;padding:22px 24px;border:3px solid var(--ink);border-radius:26px;background:var(--cream);color:var(--ink);font:inherit;cursor:pointer;box-shadow:8px 8px 0 var(--ink);transition:transform .2s,box-shadow .2s,background .2s,color .2s}
-.fd-btn:hover{transform:translate(-2px,-2px);box-shadow:11px 11px 0 var(--ink)}
-.fd-btn:focus-visible,.fd-close:focus-visible,.fd-form .btn:focus-visible,.fd-form a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-.fd-ico{grid-row:1 / span 3;width:68px;height:68px;border-radius:50%;background:var(--y);border:3px solid var(--ink);display:grid;place-items:center;transition:background .2s}
-.fd-ico svg{width:36px;height:36px}
-.fd-btn .rye{font-size:clamp(1.45rem,2.4vw,2rem);line-height:1.05}
-.fd-btn .sub{font-size:1rem;line-height:1.4}
-.fd-btn .go{justify-self:start;margin-top:6px;font-weight:800;font-size:.95rem;border-bottom:3px solid var(--y3)}
-.fd-btn[aria-expanded=true]{background:var(--green);color:var(--cream);transform:translate(6px,6px);box-shadow:2px 2px 0 var(--ink)}
-.fd-btn[aria-expanded=true] .fd-ico{background:var(--cream)}
-.fd-btn[aria-expanded=true] .go{border-color:var(--y)}
-.fd-ledge{position:relative;z-index:1;height:26px;margin-top:-14px;background:var(--ink);border-radius:16px 16px 0 0;box-shadow:inset 0 5px 0 rgba(255,248,230,.18)}
-.fd-front{position:relative;background:var(--ink) repeating-linear-gradient(90deg,transparent 0,transparent 118px,rgba(255,248,230,.07) 118px,rgba(255,248,230,.07) 121px);color:var(--cream);border-radius:0 0 26px 26px;padding:34px clamp(18px,4vw,48px) 40px;box-shadow:10px 10px 0 rgba(20,18,16,.28);min-height:150px}
-.fd-hint{font-family:Caveat,cursive;font-size:clamp(1.7rem,3vw,2.3rem);font-weight:700;color:var(--y);text-align:center;line-height:1.1;padding:22px 0}
-.fd-hint small{display:block;font-family:Outfit,sans-serif;font-size:.95rem;font-weight:400;color:rgba(255,248,230,.8);margin-top:8px}
-.fd-sheet{background:var(--cream);color:var(--ink);border:3px solid var(--y);border-radius:22px;padding:clamp(20px,3vw,34px);position:relative}
-.fd-sheet[hidden],.fd-hint[hidden],.fd-form[hidden]{display:none}
-.fd-sheet h3{font-family:Rye,serif;font-weight:400;font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.05;margin-bottom:.25em;padding-right:90px}
-.fd-sheet h3:focus{outline:none}
-.fd-sheet .lead{max-width:640px;margin-bottom:14px}
-.fd-close{position:absolute;top:14px;right:14px;min-height:44px;padding:0 16px;border:2.5px solid var(--ink);border-radius:999px;background:var(--y);font:700 15px Outfit,sans-serif;color:var(--ink);cursor:pointer}
-.fd-notice{background:#fff;border:2px dashed var(--ink);border-radius:14px;padding:12px 16px;font-size:.98rem;margin-bottom:20px}
-.fd-fields{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px}
-.fd-field{display:flex;flex-direction:column;gap:6px;min-width:0}
-.fd-field.full{grid-column:1 / -1}
-.fd-field label,.fd-field legend{font-weight:700;font-size:1rem}
-.fd-field .opt{font-weight:400;opacity:.7}
-.fd-field input[type=text],.fd-field input[type=email],.fd-field input[type=url],.fd-field textarea{width:100%;min-height:50px;padding:10px 14px;border:2.5px solid var(--ink);border-radius:14px;background:#fff;color:var(--ink);font:400 16px/1.4 Outfit,sans-serif}
-.fd-field textarea{min-height:92px;resize:vertical}
-.fd-field input:focus-visible,.fd-field textarea:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-.fd-field [aria-invalid=true]{border-color:var(--red);background:#fff3ef}
-.fd-field fieldset{border:0;min-width:0}
-.fd-radios{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
-.fd-radios label{position:relative;display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border:2.5px solid var(--ink);border-radius:999px;background:#fff;font-weight:600;cursor:pointer}
-.fd-radios input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
-.fd-radios label:has(input:checked){background:var(--ink);color:var(--y)}
-.fd-radios label:has(input:focus-visible){outline:3px solid var(--blue);outline-offset:3px}
-.fd-err{color:var(--red);font-weight:700;font-size:.92rem;min-height:0}
-.fd-err:empty{display:none}
-.fd-form .btn{font-family:inherit}
-.fd-actions{display:flex;align-items:center;gap:14px 22px;flex-wrap:wrap;margin-top:22px}
-.fd-actions .alt-link{font-weight:600}
-.fd-status{margin-top:14px;font-weight:600;min-height:1.4em}
-@media (max-width:860px){
-  #frontdesk{padding-top:80px;padding-bottom:84px}
-  .fd-head{position:relative}
-  .fd-bell{position:absolute;right:0;top:-6px;width:84px;margin:0}
-  .fd-desk{margin-top:32px}
-  .fd-items{grid-template-columns:1fr;gap:22px;padding:0 6px}
-  .fd-btn{box-shadow:6px 6px 0 var(--ink);padding:18px}
-  .fd-btn:hover{box-shadow:8px 8px 0 var(--ink)}
-  .fd-btn[aria-expanded=true]{transform:translate(4px,4px);box-shadow:2px 2px 0 var(--ink)}
-  .fd-ico{width:56px;height:56px}.fd-ico svg{width:30px;height:30px}
-  .fd-front{padding:26px 14px 28px;box-shadow:6px 6px 0 rgba(20,18,16,.28)}
-  .fd-fields{grid-template-columns:1fr}
-  .fd-sheet h3{padding-right:0;margin-top:48px}
-  .fd-close{top:12px;right:12px}
-  .fd-actions .btn{width:100%}
-}
-
-/* HAPPENINGS */
-#happenings{padding:100px 0;background:var(--green);color:var(--cream);position:relative;overflow:hidden}
-#happenings .kicker{color:var(--y)}
-.chips{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 60px}
-.chip{border:2.5px solid var(--cream);border-radius:999px;padding:10px 18px;font-weight:600;font-size:16px;transition:background .2s,color .2s,transform .2s}
-.chip:hover{background:var(--y);color:var(--ink);border-color:var(--y);transform:rotate(-3deg) scale(1.05)}
-.event{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center;background:var(--cream);color:var(--ink);border:3px solid var(--ink);border-radius:28px;padding:clamp(18px,3vw,36px);box-shadow:10px 10px 0 var(--ink)}
-.event img{border-radius:16px;border:2.5px solid var(--ink);width:100%;max-height:520px;object-fit:cover;object-position:top}
-.event .date{display:inline-block;background:var(--y);border:2.5px solid var(--ink);border-radius:14px;padding:8px 14px;font-weight:800;margin-bottom:14px}
-.event h3{font-family:Rye,serif;font-weight:400;font-size:clamp(2rem,4vw,3.2rem);line-height:1.05;margin-bottom:12px}
-.event ul{margin:14px 0 22px 1.1em}
-.flyer-row{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;margin-top:60px;align-items:center}
-.flyer-row img{border-radius:22px;border:3px solid var(--ink);transform:rotate(1.5deg);box-shadow:-10px 10px 0 var(--ink)}
-
-/* PASSES */
-#passes{padding:110px 0;background:var(--y);position:relative;overflow:hidden}
-#passes .kicker{color:var(--ink)}
-.passgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
-.pass{background:var(--cream);border:3px solid var(--ink);border-radius:26px;padding:30px 26px;box-shadow:8px 8px 0 var(--ink);display:flex;flex-direction:column;transition:transform .25s}
-.pass:hover{transform:translateY(-6px) rotate(-1deg)}
-.pass.hot{background:var(--ink);color:var(--cream)}
-.pass.hot .price{color:var(--y)}
-.pass h3{font-family:Caveat,cursive;font-size:2rem;line-height:1}
-.pass .price{font-family:Rye,serif;font-size:clamp(3rem,6vw,4.4rem);line-height:1;margin:14px 0 6px}
-.pass .price small{font-family:Outfit;font-size:1rem;font-weight:600}
-.pass p{font-size:15.5px;flex:1}
-.pass .btn{margin-top:22px;align-self:flex-start}
-.pass.hot .btn{background:var(--y);color:var(--ink);border-color:var(--y);box-shadow:4px 4px 0 var(--y)}
-.passnotes{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:34px}
-.passnotes div{border:2.5px dashed var(--ink);border-radius:20px;padding:18px 20px;font-size:15.5px}
-.passnotes b{display:block;font-size:17px}
-
+[... earlier output omitted: 277 lines, 24626 characters dropped from the start ...]
 /* GALLERY CALL */
 #gallery{padding:110px 0;background:var(--cream);overflow:hidden}
 .wall{position:relative;height:clamp(300px,44vw,480px);margin:40px 0 50px;background:repeating-linear-gradient(90deg,#f3e6c6 0 2px,transparent 2px 80px),#fbefd2;border:3px solid var(--ink);border-radius:28px;overflow:hidden}
@@ -482,6 +206,38 @@ a.pt-card:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 .wslide[data-pos="far-l"]{transform:translateX(calc(-50% - 170%)) scale(.5) rotate(-10deg);opacity:0;z-index:1;pointer-events:none}
 .wslide[data-pos="far-r"]{transform:translateX(calc(-50% + 170%)) scale(.5) rotate(10deg);opacity:0;z-index:1;pointer-events:none}
 .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* January 2027 NCAC events calendar */
+.jcal{background:#7fe3ee;border:3px solid var(--ink);border-radius:22px;padding:clamp(12px,2vw,22px);box-shadow:-10px 10px 0 var(--ink);color:#103a8a;container-type:inline-size}
+.jcal-head{display:grid;grid-template-columns:auto 1fr;grid-template-areas:"logo month" "sub sub";align-items:center;gap:2px 12px;margin-bottom:10px}
+.jcal-logo{grid-area:logo;display:flex;flex-direction:column;align-items:center;font-family:Rye,serif;font-size:clamp(22px,4.2cqw,34px);line-height:1;color:#d8231f;text-shadow:1.5px 1.5px 0 #141210;background:#b9f0f6;border-radius:14px;padding:6px 8px 5px}
+.jcal-logo span{font-family:Outfit,sans-serif;font-weight:700;font-size:clamp(6px,1.1cqw,9px);color:#6b4a12;text-shadow:none;letter-spacing:.02em;margin-top:3px;text-align:center;max-width:11em}
+.jcal-month{grid-area:month;justify-self:end;font-family:Rye,serif;font-size:clamp(38px,11cqw,92px);line-height:.95;color:#3b5bd6;text-shadow:2px 2px 0 #141210,3px 3px 0 rgba(20,18,16,.25);letter-spacing:.02em}
+.jcal-sub{grid-area:sub;font-family:Rye,serif;font-size:clamp(22px,6cqw,46px);line-height:1.1;color:#f2a13a;text-shadow:1.5px 1.5px 0 #8a4a10;margin-top:4px}
+.jgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;background:#19c3d6;border:3px solid #19c3d6;border-radius:6px}
+.jh{background:#7fe3ee;text-align:center;font-family:Rye,serif;color:#1f6fd1;font-size:clamp(10px,2.6cqw,20px);padding:4px 0 2px;text-shadow:1px 1px 0 rgba(20,18,16,.35)}
+.jh.f1{grid-column:6}.jh.f2{grid-column:7}
+.jc{background:#bdf0f6;min-height:clamp(44px,11cqw,92px);padding:3px 4px;display:flex;flex-direction:column;align-items:center;overflow:hidden}
+.jd{align-self:flex-start;font-family:Rye,serif;color:#1f6fd1;font-size:clamp(12px,3cqw,24px);line-height:1;text-shadow:1px 1px 0 rgba(20,18,16,.35)}
+.je{font-family:Rye,serif;text-align:center;line-height:1.05;margin-top:auto;margin-bottom:auto;font-size:clamp(8px,2.3cqw,17px);text-shadow:1px 1px 0 rgba(20,18,16,.45);overflow-wrap:anywhere;hyphens:manual}
+.jc.oh .je{color:#f08aa6}.jc.oas .je{color:#f28c28}.jc.dd .je{color:#e0407f}.jc.ms .je{color:#6f9a4a}.jc.cj .je{color:#e0a020}
+.jlist{display:none;list-style:none;margin:12px 0 0;padding:0;grid-template-columns:1fr 1fr;gap:6px}
+.jlist li{display:flex;flex-direction:column;background:#bdf0f6;border:2px solid #19c3d6;border-radius:10px;padding:5px 8px;line-height:1.2}
+.jlist b{font-size:12px;color:#1f6fd1}
+.jlist span{font-family:Rye,serif;font-size:14px}
+.jlist .oh span{color:#d9557a}.jlist .oas span{color:#d9701a}.jlist .dd span{color:#c42c6a}.jlist .ms span{color:#4f7a2e}.jlist .cj span{color:#b57d08}
+@container (max-width:430px){
+  .jgrid .je{display:none}
+  .jc{min-height:34px;justify-content:center}
+  .jd{align-self:center;font-size:15px}
+  .jc.has{box-shadow:inset 0 -5px 0 var(--dot,#19c3d6)}
+  .jc.oh{--dot:#f08aa6}.jc.oas{--dot:#f28c28}.jc.dd{--dot:#e0407f}.jc.ms{--dot:#6f9a4a}.jc.cj{--dot:#e0a020}
+  .jlist{display:grid}
+}
+/* relocated green flyer */
+.visit-flyer{margin:44px auto 0;max-width:760px}
+.visit-flyer img{width:100%;border-radius:22px;border:3px solid var(--ink);box-shadow:10px 10px 0 var(--ink);transform:rotate(-1deg)}
+@media (max-width:860px){.visit-flyer{margin-top:34px}.visit-flyer img{transform:none;box-shadow:6px 6px 0 var(--ink)}}
 </style>
 </head>
 <body>
@@ -547,13 +303,13 @@ a.pt-card:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
       <div class="story rv">
         <h3>Made by a family of creatives</h3>
         <p>Nirvana was started by Kelsie Dwight, a massage therapist and Reiki master, and her partner Noah, a lifelong musician. They describe themselves as a BIPOC family of creatives with kids who have big imaginations.</p>
-        <p>Life got busy. They became parents, built careers, and the things that made them feel most like themselves got pushed aside. <strong>So they made a place for it.</strong> Now you can come to work on your business, make something, learn a skill, teach a workshop, meet someone new, or just make time for yourself.</p>
+        <p>Life got busy. They became parents, built careers, and the things that made them feel most like themselves got pushed aside. <strong>So they made a place for it.</strong> Now you can come to work on your business, make something, learn a skill, teach a workshop, meet other creatives, or just make time for yourself.</p>
         <p>Nirvana works with local artists, educators, entrepreneurs and community partners to create new experiences together.</p>
       </div>
     </div>
 
     <div class="facts">
-      <div class="fact rv"><b>Feb 3, 2026</b><span>Doors opened in Northampton</span></div>
+      <div class="fact rv"><b>Feb 4, 2027</b><span>Open house in Northampton</span></div>
       <div class="fact rv"><b>1,600 ft²</b><span>Phase One of a growing space</span></div>
       <div class="fact rv"><b>Suite 100</b><span>Old School Commons, Sullivan Building</span></div>
       <div class="fact rv"><b>All ages</b><span>Artists, makers &amp; remote workers, with future kids programs on the way</span></div>
@@ -628,46 +384,44 @@ a.pt-card:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
       <h3 class="rv">A look around</h3>
       <div class="wheel rv" id="wheel" role="region" aria-roledescription="carousel" aria-label="Photos of Nirvana Noho">
       <div class="wheel-stage" id="wheelStage" tabindex="0" aria-label="Photo slideshow. Use the left and right arrow keys to change photos.">
-        <figure class="wslide" data-i="0" role="group" aria-roledescription="slide" aria-label="1 of 16"><img src="assets/cafe-couches.svg" alt="The Makers Cafe with couches, tables and chairs, and artwork hanging on green and white walls" draggable="false"><figcaption>Makers Cafe</figcaption></figure>
-        <figure class="wslide" data-i="1" role="group" aria-roledescription="slide" aria-label="2 of 16"><img src="assets/cafe-bookshelf.svg" alt="Another view of the Makers Cafe, showing the bookshelf, green double doors and tables" draggable="false"><figcaption>Makers Cafe, from the other side</figcaption></figure>
-        <figure class="wslide" data-i="2" role="group" aria-roledescription="slide" aria-label="3 of 16"><img src="assets/sullivan-entrance.svg" alt="The brick Sullivan Building entrance with tall windows and green doors, seen from the courtyard" loading="lazy" draggable="false"><figcaption>The Sullivan Building entrance</figcaption></figure>
-        <figure class="wslide" data-i="3" role="group" aria-roledescription="slide" aria-label="4 of 16"><img src="assets/studio-door.svg" alt="A doorway opening into a bright room with white brick walls and dark flooring" loading="lazy" draggable="false"><figcaption>A doorway into a bright room</figcaption></figure>
-        <figure class="wslide" data-i="4" role="group" aria-roledescription="slide" aria-label="5 of 16"><img src="assets/studio-selfie.svg" alt="Three people smiling in Nirvana's white-brick studio" loading="lazy" draggable="false"><figcaption>Smiles in the studio</figcaption></figure>
-        <figure class="wslide" data-i="5" role="group" aria-roledescription="slide" aria-label="6 of 16"><img src="assets/place-door-sign.svg" alt="A door stenciled with the Nirvana logo, beside a glass panel lettered “Creative Wellness Hub”" loading="lazy" draggable="false"><figcaption>The Nirvana door</figcaption></figure>
-        <figure class="wslide" data-i="6" role="group" aria-roledescription="slide" aria-label="7 of 16"><img src="assets/place-art-room.svg" alt="A room with green double doors, a cream armchair, tables and chairs, and artwork on green and white walls" loading="lazy" draggable="false"><figcaption>Tables, chairs and art on the walls</figcaption></figure>
-        <figure class="wslide" data-i="7" role="group" aria-roledescription="slide" aria-label="8 of 16"><img src="assets/place-supplies-shelf.svg" alt="A wooden shelf holding books, board games, colored pencils, pens and office supplies" loading="lazy" draggable="false"><figcaption>Books, games and shared supplies</figcaption></figure>
-        <figure class="wslide" data-i="8" role="group" aria-roledescription="slide" aria-label="9 of 16"><img src="assets/place-sewing-machine.svg" alt="A white sewing machine on a wooden table beside a jar of scissors labeled Safety Pins, Buttons and Misc" loading="lazy" draggable="false"><figcaption>A sewing machine and supplies</figcaption></figure>
-        <figure class="wslide" data-i="9" role="group" aria-roledescription="slide" aria-label="10 of 16"><img src="assets/place-work-together-sign.svg" alt="A tabletop sign reading “Let’s work together, NirvanaNOHO.com,” with a crystal in front" loading="lazy" draggable="false"><figcaption>“Let’s work together”</figcaption></figure>
-        <figure class="wslide" data-i="10" role="group" aria-roledescription="slide" aria-label="11 of 16"><img src="assets/place-craft-table.svg" alt="An overhead view of a round table covered with collage papers, scissors and a tablet, with a person drawing" loading="lazy" draggable="false"><figcaption>Collage and crafts at the table</figcaption></figure>
-        <figure class="wslide" data-i="11" role="group" aria-roledescription="slide" aria-label="12 of 16"><img src="assets/place-stone-wall-room.svg" alt="An empty room with white-painted stone and brick walls, two small windows, a drop ceiling and dark flooring" loading="lazy" draggable="false"><figcaption>A room with stone walls</figcaption></figure>
-        <figure class="wslide" data-i="12" role="group" aria-roledescription="slide" aria-label="13 of 16"><img src="assets/place-green-screen-setup.svg" alt="A photo setup with a green screen, a small white lace tent decorated with red hearts, and studio lights and umbrellas against stone walls" loading="lazy" draggable="false"><figcaption>Green screen and photo lights</figcaption></figure>
-        <figure class="wslide" data-i="13" role="group" aria-roledescription="slide" aria-label="14 of 16"><img src="assets/place-projector-screen.svg" alt="A video game projected onto a painted brick wall beneath a ceiling-mounted projector, next to a wooden door" loading="lazy" draggable="false"><figcaption>A game on the projector screen</figcaption></figure>
-        <figure class="wslide" data-i="14" role="group" aria-roledescription="slide" aria-label="15 of 16"><img src="assets/place-gallery-wall.svg" alt="Framed photographs of sea life, including a seahorse, hanging on a gallery wall" loading="lazy" draggable="false"><figcaption>Framed art on the gallery wall</figcaption></figure>
-        <figure class="wslide" data-i="15" role="group" aria-roledescription="slide" aria-label="16 of 16"><img src="assets/place-office-desk.svg" alt="A room with a wooden desk and laptop, a filing cabinet, a baby swing and a playpen, and a high window in white walls" loading="lazy" draggable="false"><figcaption>A desk and play corner</figcaption></figure>
+        <figure class="wslide" data-i="0" role="group" aria-roledescription="slide" aria-label="1 of 15"><img src="assets/cafe-couches.svg" alt="The Makers Cafe with couches, tables and chairs, and artwork hanging on green and white walls" draggable="false"><figcaption>Makers Cafe</figcaption></figure>
+        <figure class="wslide" data-i="1" role="group" aria-roledescription="slide" aria-label="2 of 15"><img src="assets/cafe-bookshelf.svg" alt="Another view of the Makers Cafe, showing the bookshelf, green double doors and tables" draggable="false"><figcaption>Makers Cafe, from the other side</figcaption></figure>
+        <figure class="wslide" data-i="2" role="group" aria-roledescription="slide" aria-label="3 of 15"><img src="assets/sullivan-entrance.svg" alt="The brick Sullivan Building entrance with tall windows and green doors, seen from the courtyard" loading="lazy" draggable="false"><figcaption>The Sullivan Building entrance</figcaption></figure>
+        <figure class="wslide" data-i="3" role="group" aria-roledescription="slide" aria-label="4 of 15"><img src="assets/studio-door.svg" alt="Community room" loading="lazy" draggable="false"><figcaption>Community room</figcaption></figure>
+        <figure class="wslide" data-i="4" role="group" aria-roledescription="slide" aria-label="5 of 15"><img src="assets/studio-selfie.svg" alt="Yoga in the community room: three people smiling in Nirvana's white-brick studio" loading="lazy" draggable="false"><figcaption>Yoga in the community room</figcaption></figure>
+        <figure class="wslide" data-i="5" role="group" aria-roledescription="slide" aria-label="6 of 15"><img src="assets/place-door-sign.svg" alt="A door stenciled with the Nirvana logo, beside a glass panel lettered “Creative Wellness Hub”" loading="lazy" draggable="false"><figcaption>The Nirvana door</figcaption></figure>
+        <figure class="wslide" data-i="6" role="group" aria-roledescription="slide" aria-label="7 of 15"><img src="assets/place-art-room.svg" alt="A room with green double doors, a cream armchair, tables and chairs, and artwork on green and white walls" loading="lazy" draggable="false"><figcaption>Maker's Café</figcaption></figure>
+        <figure class="wslide" data-i="7" role="group" aria-roledescription="slide" aria-label="8 of 15"><img src="assets/place-supplies-shelf.svg" alt="A wooden shelf holding books, board games, colored pencils, pens and office supplies" loading="lazy" draggable="false"><figcaption>Books, games and shared supplies</figcaption></figure>
+        <figure class="wslide" data-i="8" role="group" aria-roledescription="slide" aria-label="9 of 15"><img src="assets/place-sewing-machine.svg" alt="A white sewing machine on a wooden table beside a jar of scissors labeled Safety Pins, Buttons and Misc" loading="lazy" draggable="false"><figcaption>A sewing machine and supplies</figcaption></figure>
+        <figure class="wslide" data-i="9" role="group" aria-roledescription="slide" aria-label="10 of 15"><img src="assets/place-work-together-sign.svg" alt="A tabletop sign reading “Let’s work together, NirvanaNOHO.com,” with a crystal in front" loading="lazy" draggable="false"><figcaption>“Let’s work together”</figcaption></figure>
+        <figure class="wslide" data-i="10" role="group" aria-roledescription="slide" aria-label="11 of 15"><img src="assets/place-craft-table.svg" alt="An overhead view of a round table covered with collage papers, scissors and a tablet, with a person drawing" loading="lazy" draggable="false"><figcaption>Collage and crafts at the table</figcaption></figure>
+        <figure class="wslide" data-i="11" role="group" aria-roledescription="slide" aria-label="12 of 15"><img src="assets/place-stone-wall-room.svg" alt="Community room: an empty room with white-painted stone and brick walls, two small windows, a drop ceiling and dark flooring" loading="lazy" draggable="false"><figcaption>Community room</figcaption></figure>
+        <figure class="wslide" data-i="12" role="group" aria-roledescription="slide" aria-label="13 of 15"><img src="assets/place-green-screen-setup.svg" alt="A photo setup with a green screen, a small white lace tent decorated with red hearts, and studio lights and umbrellas against stone walls" loading="lazy" draggable="false"><figcaption>Green screen and photo lights</figcaption></figure>
+        <figure class="wslide" data-i="13" role="group" aria-roledescription="slide" aria-label="14 of 15"><img src="assets/place-projector-screen.svg" alt="A video game projected onto a painted brick wall beneath a ceiling-mounted projector, next to a wooden door" loading="lazy" draggable="false"><figcaption>A game on the projector screen</figcaption></figure>
+        <figure class="wslide" data-i="14" role="group" aria-roledescription="slide" aria-label="15 of 15"><img src="assets/place-gallery-wall.svg" alt="Framed photographs of sea life, including a seahorse, hanging on a gallery wall" loading="lazy" draggable="false"><figcaption>Framed art on the gallery wall</figcaption></figure>
       </div>
       <div class="wheel-bar">
         <button type="button" class="wbtn" id="wheelPrev" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
         <button type="button" class="wbtn play" id="wheelPlay" aria-pressed="true" aria-label="Pause slideshow"><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M8 5l11 7-11 7z"/></svg></button>
-        <span class="wheel-count" id="wheelCount" aria-hidden="true">1 / 16</span>
+        <span class="wheel-count" id="wheelCount" aria-hidden="true">1 / 15</span>
         <button type="button" class="wbtn" id="wheelNext" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
       </div>
       <div class="wheel-thumbs" id="wheelThumbs" aria-label="Choose a photo">
         <button type="button" class="wthumb" data-go="0" aria-label="Show photo 1: Makers Cafe" aria-current="true"><img src="assets/cafe-couches.svg" alt="" loading="lazy" draggable="false"></button>
         <button type="button" class="wthumb" data-go="1" aria-label="Show photo 2: Makers Cafe, from the other side"><img src="assets/cafe-bookshelf.svg" alt="" loading="lazy" draggable="false"></button>
         <button type="button" class="wthumb" data-go="2" aria-label="Show photo 3: The Sullivan Building entrance"><img src="assets/sullivan-entrance.svg" alt="" loading="lazy" draggable="false"></button>
-        <button type="button" class="wthumb" data-go="3" aria-label="Show photo 4: A doorway into a bright room"><img src="assets/studio-door.svg" alt="" loading="lazy" draggable="false"></button>
-        <button type="button" class="wthumb" data-go="4" aria-label="Show photo 5: Smiles in the studio"><img src="assets/studio-selfie.svg" alt="" loading="lazy" draggable="false"></button>
+        <button type="button" class="wthumb" data-go="3" aria-label="Show photo 4: Community room"><img src="assets/studio-door.svg" alt="" loading="lazy" draggable="false"></button>
+        <button type="button" class="wthumb" data-go="4" aria-label="Show photo 5: Yoga in the community room"><img src="assets/studio-selfie.svg" alt="" loading="lazy" draggable="false"></button>
         <button type="button" class="wthumb" data-go="5" aria-label="Show photo 6: The Nirvana door"><img src="assets/place-door-sign.svg" alt="" loading="lazy" draggable="false"></button>
-        <button type="button" class="wthumb" data-go="6" aria-label="Show photo 7: Tables, chairs and art on the walls"><img src="assets/place-art-room.svg" alt="" loading="lazy" draggable="false"></button>
+        <button type="button" class="wthumb" data-go="6" aria-label="Show photo 7: Maker's Café"><img src="assets/place-art-room.svg" alt="" loading="lazy" draggable="false"></button>
         <button type="button" class="wthumb" data-go="7" aria-label="Show photo 8: Books, games and shared supplies"><img src="assets/place-supplies-shelf.svg" alt="" loading="lazy" draggable="false"></button>
         <button type="button" class="wthumb" data-go="8" aria-label="Show photo 9: A sewing machine and supplies"><img src="assets/place-sewing-machine.svg" alt="" loading="lazy" draggable="false"></button>
         <button type="button" class="wthumb" data-go="9" aria-label="Show photo 10: “Let’s work together”"><img src="assets/place-work-together-sign.svg" alt="" loading="lazy" draggable="false"></button>
         <button type="button" class="wthumb" data-go="10" aria-label="Show photo 11: Collage and crafts at the table"><img src="assets/place-craft-table.svg" alt="" loading="lazy" draggable="false"></button>
-        <button type="button" class="wthumb" data-go="11" aria-label="Show photo 12: A room with stone walls"><img src="assets/place-stone-wall-room.svg" alt="" loading="lazy" draggable="false"></button>
+        <button type="button" class="wthumb" data-go="11" aria-label="Show photo 12: Community room"><img src="assets/place-stone-wall-room.svg" alt="" loading="lazy" draggable="false"></button>
         <button type="button" class="wthumb" data-go="12" aria-label="Show photo 13: Green screen and photo lights"><img src="assets/place-green-screen-setup.svg" alt="" loading="lazy" draggable="false"></button>
         <button type="button" class="wthumb" data-go="13" aria-label="Show photo 14: A game on the projector screen"><img src="assets/place-projector-screen.svg" alt="" loading="lazy" draggable="false"></button>
         <button type="button" class="wthumb" data-go="14" aria-label="Show photo 15: Framed art on the gallery wall"><img src="assets/place-gallery-wall.svg" alt="" loading="lazy" draggable="false"></button>
-        <button type="button" class="wthumb" data-go="15" aria-label="Show photo 16: A desk and play corner"><img src="assets/place-office-desk.svg" alt="" loading="lazy" draggable="false"></button>
       </div>
       <p class="wheel-hint">Swipe, use the arrows, or tap a thumbnail to look around.</p>
       <p class="sr-only" id="wheelLive" aria-live="polite"></p>
@@ -696,7 +450,7 @@ a.pt-card:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
     <h2 class="big rv">Create, move, learn &amp; grow.</h2>
     <p class="rv" style="max-width:720px">Nirvana is open for scheduled workshops, classes, programs, creative coworking and community events. New offerings are added regularly through collaborations with members and community partners.</p>
     <div class="chips rv">
-      <span class="chip">Gaming hours</span><span class="chip">Band rehearsal</span><span class="chip">Moving meditation</span><span class="chip">Spoken word poetry</span><span class="chip">Crafting socials</span><span class="chip">Future kids programs</span><span class="chip">Self-Reiki classes</span><span class="chip">Spiritual life coaching</span><span class="chip">Markets &amp; pop-ups</span><span class="chip">Workshops</span>
+      <span class="chip">Gaming hours</span><span class="chip">Band rehearsal</span><span class="chip">Moving meditation</span><span class="chip">Spoken word poetry</span><span class="chip">Open Art Studio</span><span class="chip">Future kids programs</span><span class="chip">Self-Reiki classes</span><span class="chip">Spiritual life coaching</span><span class="chip">Markets &amp; pop-ups</span><span class="chip">Workshops</span>
     </div>
 
     <div class="prog-block">
@@ -740,9 +494,13 @@ a.pt-card:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
     </article>
 
     <div class="flyer-row">
-      <img class="rv" src="assets/flyer-green.svg" alt="Nirvana NoHo Creative Wellness Hub flyer listing coworking, markets, crafts, media, wellness, music and meet ups" loading="lazy">
+      <div class="jcal rv" role="group" aria-label="January 2027 NCAC events calendar">
+        <div class="jcal-head"><span class="jcal-logo" aria-hidden="true">NCAC<span>Nirvana Creative Artist Collective</span></span><span class="jcal-month">January</span><span class="jcal-sub">NCAC Events</span></div>
+        <div class="jgrid" aria-hidden="true"><div class="jh">Sun</div><div class="jh">Mon</div><div class="jh">Tue</div><div class="jh">Wed</div><div class="jh">Thur</div><div class="jh f1">Fri</div><div class="jh f2">Sat</div><div class="jc" style="grid-column:6"><span class="jd">1</span></div><div class="jc"><span class="jd">2</span></div><div class="jc"><span class="jd">3</span></div><div class="jc has oh"><span class="jd">4</span><span class="je">Open House</span></div><div class="jc"><span class="jd">5</span></div><div class="jc has oas"><span class="jd">6</span><span class="je">Open Art Studio</span></div><div class="jc"><span class="jd">7</span></div><div class="jc"><span class="jd">8</span></div><div class="jc has dd"><span class="jd">9</span><span class="je">Drag &amp; Draw</span></div><div class="jc"><span class="jd">10</span></div><div class="jc"><span class="jd">11</span></div><div class="jc"><span class="jd">12</span></div><div class="jc has oas"><span class="jd">13</span><span class="je">Open Art Studio</span></div><div class="jc"><span class="jd">14</span></div><div class="jc"><span class="jd">15</span></div><div class="jc"><span class="jd">16</span></div><div class="jc"><span class="jd">17</span></div><div class="jc"><span class="jd">18</span></div><div class="jc"><span class="jd">19</span></div><div class="jc has oas"><span class="jd">20</span><span class="je">Open Art Studio</span></div><div class="jc has ms"><span class="jd">21</span><span class="je">Music &amp; Sol</span></div><div class="jc"><span class="jd">22</span></div><div class="jc has dd"><span class="jd">23</span><span class="je">Drag &amp; Draw</span></div><div class="jc"><span class="jd">24</span></div><div class="jc"><span class="jd">25</span></div><div class="jc"><span class="jd">26</span></div><div class="jc has oas"><span class="jd">27</span><span class="je">Open Art Studio</span></div><div class="jc has ms"><span class="jd">28</span><span class="je">Music &amp; Sol</span></div><div class="jc"><span class="jd">29</span></div><div class="jc has cj"><span class="jd">30</span><span class="je">Collage<br>Journaling</span></div></div>
+        <ul class="jlist" aria-label="January 2027 events"><li class="oh"><b>Mon Jan 4</b><span>Open House</span></li><li class="oas"><b>Wed Jan 6</b><span>Open Art Studio</span></li><li class="dd"><b>Sat Jan 9</b><span>Drag &amp; Draw</span></li><li class="oas"><b>Wed Jan 13</b><span>Open Art Studio</span></li><li class="oas"><b>Wed Jan 20</b><span>Open Art Studio</span></li><li class="ms"><b>Thu Jan 21</b><span>Music &amp; Sol</span></li><li class="dd"><b>Sat Jan 23</b><span>Drag &amp; Draw</span></li><li class="oas"><b>Wed Jan 27</b><span>Open Art Studio</span></li><li class="ms"><b>Thu Jan 28</b><span>Music &amp; Sol</span></li><li class="cj"><b>Sat Jan 30</b><span>Collage Journaling</span></li></ul>
+      </div>
       <div class="rv">
-        <h3 class="rye" style="font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.05;margin-bottom:12px">Crafting Socials</h3>
+        <h3 class="rye" style="font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.05;margin-bottom:12px">Open Art Studio</h3>
         <p>A casual, hands-on get-together for artists, beginners, families and friends. Bring a project or start something new. Nirvana focuses on repurposing, with preloved clothing ready for a crafter's touch, jewelry-making tools, colored paper, acrylic paint and colored pencils.</p>
         <p style="margin-top:16px"><a class="btn alt" href="https://www.eventbrite.com/o/nirvana-115422141621" target="_blank" rel="noopener">See all events</a></p>
       </div>
@@ -977,6 +735,9 @@ a.pt-card:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
       </div>
       <div class="map rv"><div class="ph" data-src="https://maps.google.com/maps?q=17%20New%20South%20St%2C%20Northampton%2C%20MA%2001060&amp;z=16&amp;output=embed" data-title="Map of 17 New South St, Northampton" style="height:100%;min-height:380px">Loading map…</div></div>
     </div>
+    <figure class="visit-flyer rv">
+      <img src="assets/flyer-green.svg" alt="Nirvana NoHo Creative Wellness Hub flyer listing coworking, markets, crafts, media, wellness, music and meet ups" loading="lazy">
+    </figure>
   </div>
 </section>
 </main>
