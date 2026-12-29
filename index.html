@@ -514,6 +514,28 @@ a.pt-card:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 .visit-flyer{margin:44px auto 0;max-width:760px}
 .visit-flyer img{width:100%;border-radius:22px;border:3px solid var(--ink);box-shadow:10px 10px 0 var(--ink);transform:rotate(-1deg)}
 @media (max-width:860px){.visit-flyer{margin-top:34px}.visit-flyer img{transform:none;box-shadow:6px 6px 0 var(--ink)}}
+
+/* DEC 29: new content from nirvananoho.com */
+.am-card.ncac{grid-column:1/-1}
+.am-card.ncac p+p{margin-top:8px}
+.office-note .soon{display:block;margin-top:10px}
+.flyers{margin-top:72px}
+.flyers .fl-intro{max-width:720px}
+.fl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:28px}
+.fl{display:flex;flex-direction:column;background:var(--cream);color:var(--ink);border:3px solid var(--ink);border-radius:24px;padding:14px 14px 20px;box-shadow:8px 8px 0 var(--ink)}
+.fl a.fl-img{display:block;border-radius:14px;overflow:hidden;border:2.5px solid var(--ink)}
+.fl img{display:block;width:100%;height:auto}
+.fl .fl-when{align-self:flex-start;display:inline-block;background:var(--y);border:2px solid var(--ink);border-radius:999px;padding:4px 12px;font-weight:800;font-size:14px;margin:16px 0 8px}
+.fl h4{font-family:Rye,serif;font-weight:400;font-size:clamp(1.3rem,1.8vw,1.6rem);line-height:1.1;margin-bottom:6px}
+.fl p{font-size:15.5px}
+.fl .fl-link{margin-top:auto;padding-top:14px;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.impact-stats{margin-top:26px}
+.impact-stats h4{font-family:Caveat,cursive;font-weight:700;font-size:1.8rem;line-height:1;margin-bottom:12px}
+.is-grid{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin:0;padding:0}
+.is-grid li{border:2.5px solid var(--ink);border-radius:18px;background:var(--cream);padding:14px 12px;text-align:center;font-size:14.5px;line-height:1.25}
+.is-grid b{display:block;font-family:Rye,serif;font-weight:400;font-size:clamp(1.4rem,2vw,1.9rem);line-height:1.1;margin-bottom:4px}
+@media (max-width:1000px){.fl-grid{grid-template-columns:1fr 1fr}.is-grid{grid-template-columns:repeat(3,1fr)}.fl{box-shadow:6px 6px 0 var(--ink)}}
+@media (max-width:600px){.fl-grid{grid-template-columns:1fr}.is-grid{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
@@ -607,6 +629,11 @@ a.pt-card:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
           <li><b>Northampton Arts Council</b><span>A spotlight on Nirvana as a new community-centered creative hub in Northampton.</span><a href="https://www.northamptonartscouncil.org/news/spotlight-on-local-resources-nirvana-creative-community-hub" target="_blank" rel="noopener">Read the full story ↗</a></li>
           <li><b>Daily Hampshire Gazette</b><span>“The 1,600-square-foot space opened on Feb. 3 and functions as a creative hub where people can ‘move, make, work, reset and connect.’”</span><a href="https://gazettenet.com/2026/02/19/learing-to-fly-new-wellness-space-nirvana-opens-in-northampton/" target="_blank" rel="noopener">Read the full story ↗</a></li>
         </ul>
+      </div>
+      <div class="am-card ncac rv">
+        <h3>Nirvana Creative Artist Collective (NCAC)</h3>
+        <p>Our in-house creative partner, the Nirvana Creative Artist Collective (NCAC), hosts programs in the Community Room that foster community engagement, skill exchange, gatherings and entertainment.</p>
+        <p>Established by artists at Nirvana Noho, NCAC is a nonprofit organization dedicated to organizing community events and supporting small businesses that emphasize creativity, education and wellness. It offers resources and support tailored for creatives.</p>
       </div>
       <div class="am-card note rv">
         <h3>Good to know</h3>
@@ -706,7 +733,7 @@ a.pt-card:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 
     <div class="office-note rv">
       <h3>Private office space</h3>
-      <p>Nirvana also provides private office space for mission-aligned professionals, practitioners and organizations who want to grow alongside our community. <a class="line" href="mailto:NCACcreates@gmail.com?subject=Private%20office%20space">Ask about office space →</a></p>
+      <p>Nirvana also provides private office space for mission-aligned professionals, practitioners and organizations who want to grow alongside our community. <a class="line" href="mailto:NCACcreates@gmail.com?subject=Private%20office%20space">Ask about office space →</a><span class="soon"><b>More to come:</b> Nirvana is working to complete an additional office space, including a private meeting room and an artist-in-residence suite, plus a child watch program that lets kids play while caregivers work, connect and learn.</span></p>
     </div>
   </div>
 </section>
@@ -782,7 +809,57 @@ a.pt-card:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
       </div>
     </div>
   </div>
-</section>
+
+    <div class="flyers" id="flyers">
+      <div class="kicker rv">Event &amp; program flyers</div>
+      <h3 class="m-sub rv" style="font-size:clamp(1.8rem,3.4vw,2.6rem)">Flyers from NCAC.</h3>
+      <p class="rv fl-intro">Here's a closer look at upcoming NCAC events and programs at Nirvana. Tap a flyer to see details and RSVP on Eventbrite.</p>
+      <div class="fl-grid">
+      <article class="fl rv">
+        <a class="fl-img" href="https://www.eventbrite.com/e/drag-draw-tickets-2005998432311" target="_blank" rel="noopener"><img src="assets/flyer-drag-draw.svg" alt="Drag &amp; Draw flyer: NCAC presents Drag &amp; Draw, January 9th, 7–9 PM, $25, 17 New South St, Northampton" width="1000" height="1294" loading="lazy"></a>
+        <span class="fl-when">Sat · Jan 9 · 7–9 PM</span>
+        <h4>Drag &amp; Draw</h4>
+        <p>$25. Some art supplies will be available; please feel free to bring your own.</p>
+        <a class="fl-link" href="https://www.eventbrite.com/e/drag-draw-tickets-2005998432311" target="_blank" rel="noopener">Details &amp; tickets on Eventbrite ↗</a>
+      </article>
+      <article class="fl rv">
+        <a class="fl-img" href="https://www.eventbrite.com/e/open-art-studio-tickets-2006621213065" target="_blank" rel="noopener"><img src="assets/flyer-open-art-studio.svg" alt="Open Art Studio flyer: every Wednesday, 4–8 PM, Nirvana Noho, 17 New South St" width="1000" height="1294" loading="lazy"></a>
+        <span class="fl-when">Every Wednesday · 4–8 PM</span>
+        <h4>Open Art Studio</h4>
+        <p>Bring your crafts or start a new one! Shared art supplies include sewing machines, fabric, yarn, color pencils, paper, acrylic paint and more.</p>
+        <a class="fl-link" href="https://www.eventbrite.com/e/open-art-studio-tickets-2006621213065" target="_blank" rel="noopener">Details &amp; tickets on Eventbrite ↗</a>
+      </article>
+      <article class="fl rv">
+        <a class="fl-img" href="https://www.eventbrite.com/e/music-4-soul-tickets-2006621825898" target="_blank" rel="noopener"><img src="assets/flyer-music-4-soul.svg" alt="Music 4 Soul flyer: four Thursday sessions, 5–8 PM, January 21st through February 11th, $200 full course" width="1000" height="1294" loading="lazy"></a>
+        <span class="fl-when">Thursdays · Jan 21 – Feb 11 · 5–8 PM</span>
+        <h4>Music 4 Soul</h4>
+        <p>Calling all songwriters, music enthusiasts and aspiring writers! Learn the art of songwriting with Hymn. Four Thursday sessions, $200 full course. Materials are included.</p>
+        <a class="fl-link" href="https://www.eventbrite.com/e/music-4-soul-tickets-2006621825898" target="_blank" rel="noopener">Details &amp; tickets on Eventbrite ↗</a>
+      </article>
+      <article class="fl rv">
+        <a class="fl-img" href="https://www.eventbrite.com/e/collage-journaling-tickets-2007320564845" target="_blank" rel="noopener"><img src="assets/flyer-collage-journaling.svg" alt="Collage Journaling flyer: January 30th from 1–4 PM, Nirvana Noho, 17 New South St, Northampton" width="1000" height="1294" loading="lazy"></a>
+        <span class="fl-when">Sat · Jan 30 · 1–4 PM</span>
+        <h4>Collage Journaling</h4>
+        <p>Explore journaling and create stunning collages. Bring extra magazines to share. A few journals are available for donation, and guests are encouraged to bring materials to share.</p>
+        <a class="fl-link" href="https://www.eventbrite.com/e/collage-journaling-tickets-2007320564845" target="_blank" rel="noopener">Details &amp; tickets on Eventbrite ↗</a>
+      </article>
+      <article class="fl rv">
+        <a class="fl-img" href="https://www.eventbrite.com/e/bipoc-potluck-tickets-2002492815918" target="_blank" rel="noopener"><img src="assets/flyer-bipoc-potluck-ncac.svg" alt="BIPOC Potluck Party flyer from NCAC: February 18, 2027, 6–8 PM, Nirvana Noho, 17 New South St, Suite 100" width="1000" height="1294" loading="lazy"></a>
+        <span class="fl-when">Thu · Feb 18, 2027 · 6–8 PM</span>
+        <h4>BIPOC Potluck Party</h4>
+        <p>A gathering for food, conversation and community, for all Black, Indigenous, people of color and marginalized individuals. Hosts: Ella Alk Inuk.</p>
+        <a class="fl-link" href="https://www.eventbrite.com/e/bipoc-potluck-tickets-2002492815918" target="_blank" rel="noopener">Details &amp; tickets on Eventbrite ↗</a>
+      </article>
+      <article class="fl rv">
+        <a class="fl-img" href="https://www.eventbrite.com/e/gym-class-for-your-mind-tickets-2006625069600" target="_blank" rel="noopener"><img src="assets/flyer-gym-class-mind.svg" alt="Gym Class for Your Mind flyer from Discovering Shadow: Tuesdays, Feb 23 – Mar 30, 5–7:30 PM, $99 per class or $500 for the entire course" width="1000" height="1294" loading="lazy"></a>
+        <span class="fl-when">Tuesdays · Feb 23 – Mar 30 · 5–7:30 PM</span>
+        <h4>Gym Class for Your Mind</h4>
+        <p>Discovering Shadow · Stories of Triumph: a six-week program with Kelsie focused on self-mastery, purpose and spiritual healing. $99 per class or $500 for the entire course.</p>
+        <a class="fl-link" href="https://www.eventbrite.com/e/gym-class-for-your-mind-tickets-2006625069600" target="_blank" rel="noopener">Details &amp; tickets on Eventbrite ↗</a>
+      </article>
+      </div>
+    </div>
+  </section>
 
 <section id="passes">
   <div class="wrap">
@@ -796,7 +873,7 @@ a.pt-card:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
     </div>
     <div class="passnotes">
       <div class="rv"><b>Volunteer &amp; contribute</b>Help with simple cleanup or share a skill or service. You can choose volunteering right on the intake form.</div>
-      <div class="rv"><b>Host something</b>Teach a class, run a workshop, or rent the Community &amp; Movement Room for your event. Rates are generally $65/hour with a minimum 3-hour booking. Share your event details and preferred date, and we'll review availability and pricing.<br><a class="btn" href="https://form.jotform.com/262716390799068" target="_blank" rel="noopener">Rental / event / program inquiry ↗</a></div>
+      <div class="rv"><b>Host something</b>Teach a class, run a workshop, or rent the Community &amp; Movement Room for your event. Rates are generally $65/hour with a minimum 3-hour booking. Share your event details and preferred date, and we'll review availability and pricing. All collaborative events and programs are managed by NCAC, and depending on your needs we can connect you with them to make arrangements.<br><a class="btn" href="https://form.jotform.com/262716390799068" target="_blank" rel="noopener">Rental / event / program inquiry ↗</a></div>
     </div>
   </div>
 </section>
@@ -874,13 +951,24 @@ a.pt-card:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
       <div class="kicker rv">Projects &amp; impact</div>
       <h3 class="m-sub rv" style="font-size:clamp(1.8rem,3.4vw,2.6rem)">Let's make more possible.</h3>
       <p class="rv">These community projects help Nirvana grow into an even better place to create, gather and learn.</p>
+      <div class="impact-stats rv">
+        <h4>Our community impact</h4>
+        <ul class="is-grid">
+          <li><b>35</b>families served</li>
+          <li><b>42</b>community events hosted</li>
+          <li><b>17</b>artists supported</li>
+          <li><b>$12,000</b>in scholarships awarded</li>
+          <li><b>300</b>volunteer hours</li>
+          <li><b>98%</b>participant satisfaction</li>
+        </ul>
+      </div>
       <div class="proj-grid">
-        <div class="proj rv"><h4>Build the Booth</h4><span class="goal">Goal $8,000</span><p>Help complete Nirvana's professional recording studio, providing affordable access for musicians, podcasters, content creators, educators and more.</p></div>
+        <div class="proj rv"><h4>Build the Booth</h4><span class="goal">Goal $15,000</span><p>Help complete Nirvana's professional recording studio, providing affordable access for musicians, podcasters, content creators, educators and more.</p></div>
         <div class="proj rv"><h4>Bathroom upgrade</h4><span class="goal">Goal $2,500</span><p>Help us provide a handicap accessible bathroom, baby changing table and other caring restroom needs.</p></div>
-        <div class="proj rv"><h4>Maker's Café upgrade</h4><span class="goal">Goal $5,000</span><p>Help create a welcoming community workspace where creativity and collaboration thrive. We could use an upgrade to our tables, chairs and other equipment in our Maker's Cafe.</p></div>
+        <div class="proj rv"><h4>Maker's Café upgrade</h4><span class="goal">Goal $8,000</span><p>Help create a welcoming community workspace where creativity and collaboration thrive. We could use an upgrade to our tables, chairs and other equipment in our Maker's Cafe.</p></div>
         <div class="proj rv"><h4>Commercial Kitchen</h4><span class="goal">Goal $3,500</span><p>Help us turn our community kitchen into an official commercial kitchen!</p></div>
         <div class="proj rv"><h4>Community Room upgrade</h4><span class="goal">Goal $3,500</span><p>Help us turn our community room into the perfect place for all of our community events. Our space could use help with sound proofing, as this room echoes and makes it harder to offer certain events, plus other fixes to ensure a wonderful experience for all.</p></div>
-        <div class="proj rv"><h4>Rising Voices Artist Fellowship</h4><span class="goal">Monthly goal $5,000</span><p>Provide scholarships so financial barriers never prevent someone from participating. Each monthly donation helps us provide access to low income artists, creatives and families.</p></div>
+        <div class="proj rv"><h4>Rising Voices Artist Fellowship</h4><span class="goal">Annual goal $25,000</span><p>Provide scholarships so financial barriers never prevent someone from participating. Help us provide access to low income artists, creatives and families.</p></div>
       </div>
       <p class="rv" style="margin-top:26px">Want to support a project? <a class="line" href="mailto:NCACcreates@gmail.com?subject=Supporting%20a%20Nirvana%20community%20project" style="font-weight:700;text-decoration:underline;text-underline-offset:3px">Email NCACcreates@gmail.com</a>.</p>
     </div>
